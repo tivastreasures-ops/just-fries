@@ -1,0 +1,122 @@
+[
+  {
+    "chain": "Applebee's",
+    "still_in_business": true,
+    "business_note": "Operating; applebees.com menu pages live (c) 2026.",
+    "burger": {
+      "beef": {"status": "offered", "seasoned": "yes", "product": "Classic Burger (all Handcrafted Burgers use an all-beef patty)", "kind": "official", "url": "https://cm.applebees.com/en/menu/handcrafted-burgers/classic-burger?order=1", "quote": "Juicy all-beef patty, lettuce, tomato, onion and pickles on a Brioche bun. ... Customize Ingredients (optional) Bar & Grill Seasoning", "menu_url": "", "note": "Seasoning is shown as a default, removable ingredient ('Bar & Grill Seasoning') in the Classic Burger's customize list on Applebee's own ordering page; blend not itemized. Bourbon Street burger is additionally 'jazzed up with Cajun spices' (https://www.applebees.com/en/menu/handcrafted-burgers/bourbon-street-mushroom-swiss-burger)."},
+      "turkey": {"status": "unknown", "product": "", "kind": "official", "url": "https://cm.applebees.com/en/menu/handcrafted-burgers/classic-burger?order=1", "quote": "Burger Patty (Required) Beef Patty ... Impossible® Patty ... Grilled Chicken ... Hand-Breaded Crispy Chicken Breast", "menu_url": "", "note": "No turkey seen on any burger page read, and the patty choices offered are beef, Impossible, grilled or crispy chicken only. But the full Handcrafted Burgers category page (applebees.com/en/menu/handcrafted-burgers) is JS-only and could not be read, so not marked not_offered."},
+      "plant": {"status": "offered", "product": "Impossible Cheeseburger / Impossible® Patty substitute on any burger", "kind": "official", "url": "https://cm4.applebees.com/-/media/applebees2/files/applebees-vegan-and-vegetarian-guide-mm4111825.pdf", "quote": "Impossible Cheeseburger (vegetarian guide, applicable as of 11/12/2025); ordering page lists 'Impossible® Patty + $2.50'", "menu_url": "", "note": "Vegetarian and Vegan Menu Guide is linked from applebees.com/en/nutrition."}
+    },
+    "drinks": {
+      "Coke": {"status": "unknown", "kind": "secondary", "url": "https://applebeesmenuss.com/applebees-drink-menu", "quote": "Atlanta pours Coca-Cola products instead (Diet Coke 0 calories, Sprite and Pibb Xtra 140)", "note": "Secondary only; Applebee's is a Pepsi chain at most locations but a fan site reports at least one location serving Coca-Cola products."},
+      "Pepsi": {"status": "offered", "kind": "official", "url": "https://www.applebees.com/en/menu/dirty-fountain-sodas/new-dirty-fountain-sodas", "quote": "Cherry Charmed Pepsi®: Classic, cold and crisp PEPSI® mixed with the bold, sweet & tart flavor of grenadine.", "note": "Also listed as 'Pepsi' under 1/2 Gallon Fountain Drinks at https://catering.applebees.com/8078 (White Lake, MI)."},
+      "Sprite": {"status": "unknown", "kind": "secondary", "url": "https://applebeesmenuss.com/applebees-drink-menu", "quote": "Atlanta pours Coca-Cola products instead (... Sprite ...)", "note": "Secondary only; typical lemon-lime at Pepsi locations is Starry (official catering list shows 'Starry')."},
+      "7-Up": {"status": "unknown", "kind": "", "url": "", "quote": "", "note": "Not seen. Official White Lake catering list shows Starry as the lemon-lime; full official beverage list not readable."},
+      "Mountain Dew": {"status": "offered", "kind": "official", "url": "https://www.applebees.com/en/menu/dirty-fountain-sodas/new-dirty-fountain-sodas", "quote": "Mango Dream Dew: MOUNTAIN DEW® signature citrus blend mixed with a tangy mango twist.", "note": "Also 'Mountain Dew' and 'Mountain Dew Dark Berry Bash' on https://catering.applebees.com/8078."},
+      "fruit punch": {"status": "unknown", "kind": "", "url": "", "quote": "", "note": "Not seen on any official page read."},
+      "sweet tea": {"status": "unknown", "kind": "secondary", "url": "https://applebeesmenuu.com/drinks-menu", "quote": "Brewed Sweet Iced Tea", "note": "Official catering page shows only 'Brewed Iced Tea' and flavored iced teas; sweet tea appears only on fan sites."},
+      "lemonade": {"status": "offered", "kind": "official", "url": "https://catering.applebees.com/8078", "quote": "1/2 Gallon Lemonades ... Classic Lemonade 800 cals $5.99", "note": "Location-specific catering page on Applebee's own domain (White Lake Township, MI)."},
+      "Hi-C": {"status": "unknown", "kind": "", "url": "", "quote": "", "note": "Not seen."},
+      "Coca-Cola Freestyle": {"status": "unknown", "kind": "", "url": "", "quote": "", "note": "No statement found."},
+      "_menu_url": "",
+      "_note": "Applebee's non-alcoholic beverage pages (https://www.applebees.com/en/menu/non-alcoholic-beverages and /fountain-drinks) are JS-only and returned no item list, so no not_offered is claimed. Site footer carries the PepsiCo trademark notice (PEPSI, DIET PEPSI, MTN DEW, SIERRA MIST). Drinks vary by location (fan site reports an Atlanta location on Coca-Cola)."
+    },
+    "mac": {"status": "yes", "product": "4-Cheese Mac & Cheese", "kind": "official", "url": "https://www.applebees.com/en/menu/sides/4-cheese-mac-and-cheese", "quote": "Menu / Sides  4-Cheese Mac & Cheese ¥  390 Cal", "menu_url": "", "note": "¥ marks items containing pork on Applebee's menu."},
+    "fries": [
+      {"name": "Classic fries", "cut": "unknown", "seasoning": "unknown", "topping": "none", "kind": "official", "url": "https://www.applebees.com/en/menu/handcrafted-burgers/classic-burger", "quote": "Served with classic fries."}
+    ],
+    "notes": "Failed/JS-only official pages: applebees.com/en/menu/handcrafted-burgers, /non-alcoholic-beverages, /non-alcoholic-beverages/fountain-drinks (no item lists rendered). Nutrition FAQ PDF (as of 10/29/25) has no item lists. Interactive nutrition menu not read."
+  },
+  {
+    "chain": "TGI Fridays",
+    "still_in_business": true,
+    "business_note": "Still operating in the US (about 69-72 franchised US restaurants in late 2026) after TGI Friday's Inc.'s Nov 2024 Chapter 11; liquidation plan for the old corporate entity confirmed July 24, 2026 while the brand continues under Sugarloaf ownership. Sources (secondary): https://www.nrn.com/casual-dining/tgi-fridays-liquidation-plan-approved-as-chapter-11-winds-down ; https://www.nrn.com/casual-dining/tgi-fridays-signs-first-u-s-development-agreement-in-10-years",
+    "burger": {
+      "beef": {"status": "offered", "seasoned": "unknown", "product": "Cheeseburger, Bacon Cheeseburger, Whiskey-Glazed Burger, Truffle Mushroom Swiss Burger, Texas BBQ Bacon Cheeseburger, Big Queso Energy Burger", "kind": "official", "url": "https://tgifridays.com/wp-content/uploads/2026/02/TGI-Fridays-SYSTEM-ANI-Document-Q1-2026-Rollout-post-02.17.2027v1.pdf", "quote": "BURGERS & SANDWICHES ... Bacon Cheeseburger ... Whiskey-Glazed Burger", "menu_url": "", "note": "Nutrition guide gives no ingredients; no official wording found on whether salt/pepper/seasoning is added to the patty."},
+      "turkey": {"status": "not_offered", "product": "", "kind": "official", "url": "https://tgifridays.com/wp-content/uploads/2026/02/TGI-Fridays-SYSTEM-ANI-Document-Q1-2026-Rollout-post-02.17.2027v1.pdf", "quote": "", "menu_url": "https://tgifridays.com/wp-content/uploads/2026/02/TGI-Fridays-SYSTEM-ANI-Document-Q1-2026-Rollout-post-02.17.2027v1.pdf", "note": "Full US Nutrition & Allergen Information (as of 02.17.2026v1, linked from tgifridays.com/nutritional-information). Burger rows and patty substitutions list beef and Beyond Meat only; no turkey."},
+      "plant": {"status": "offered", "product": "The Beyond Meat® Cheeseburger (Beyond Meat® patty can be subbed on any burger)", "kind": "official", "url": "https://tgifridays.com/wp-content/uploads/2026/02/TGI-Fridays-SYSTEM-ANI-Document-Q1-2026-Rollout-post-02.17.2027v1.pdf", "quote": "The Beyond Meat ® Cheeseburger 1020 ... Sub - Beyond Meat® Patty (1) 460", "menu_url": "", "note": ""}
+    },
+    "drinks": {
+      "Coke": {"status": "offered", "kind": "official", "url": "https://tgifridays.com/wp-content/uploads/2026/02/TGI-Fridays-SYSTEM-ANI-Document-Q1-2026-Rollout-post-02.17.2027v1.pdf", "quote": "Fountain Drinks (12 fl.) Coca-Cola 140"},
+      "Pepsi": {"status": "not_offered", "kind": "official", "url": "https://tgifridays.com/wp-content/uploads/2026/02/TGI-Fridays-SYSTEM-ANI-Document-Q1-2026-Rollout-post-02.17.2027v1.pdf", "quote": ""},
+      "Sprite": {"status": "offered", "kind": "official", "url": "https://tgifridays.com/wp-content/uploads/2026/02/TGI-Fridays-SYSTEM-ANI-Document-Q1-2026-Rollout-post-02.17.2027v1.pdf", "quote": "Sprite 160"},
+      "7-Up": {"status": "not_offered", "kind": "official", "url": "https://tgifridays.com/wp-content/uploads/2026/02/TGI-Fridays-SYSTEM-ANI-Document-Q1-2026-Rollout-post-02.17.2027v1.pdf", "quote": ""},
+      "Mountain Dew": {"status": "not_offered", "kind": "official", "url": "https://tgifridays.com/wp-content/uploads/2026/02/TGI-Fridays-SYSTEM-ANI-Document-Q1-2026-Rollout-post-02.17.2027v1.pdf", "quote": ""},
+      "fruit punch": {"status": "not_offered", "kind": "official", "url": "https://tgifridays.com/wp-content/uploads/2026/02/TGI-Fridays-SYSTEM-ANI-Document-Q1-2026-Rollout-post-02.17.2027v1.pdf", "quote": "", "note": "Only 'fruit punch' in the guide is an alcoholic hard seltzer (Happy Dad Fruit Punch Hard Seltzer, seen in the May 2025 guide), not a soft drink."},
+      "sweet tea": {"status": "offered", "kind": "official", "url": "https://tgifridays.com/wp-content/uploads/2026/02/TGI-Fridays-SYSTEM-ANI-Document-Q1-2026-Rollout-post-02.17.2027v1.pdf", "quote": "Gold Peak Sweet Tea 120"},
+      "lemonade": {"status": "offered", "kind": "official", "url": "https://tgifridays.com/wp-content/uploads/2026/02/TGI-Fridays-SYSTEM-ANI-Document-Q1-2026-Rollout-post-02.17.2027v1.pdf", "quote": "Lemonade Minute Maid 170"},
+      "Hi-C": {"status": "not_offered", "kind": "official", "url": "https://tgifridays.com/wp-content/uploads/2026/02/TGI-Fridays-SYSTEM-ANI-Document-Q1-2026-Rollout-post-02.17.2027v1.pdf", "quote": ""},
+      "Coca-Cola Freestyle": {"status": "unknown", "kind": "", "url": "", "quote": "", "note": "No statement found."},
+      "_menu_url": "https://tgifridays.com/wp-content/uploads/2026/02/TGI-Fridays-SYSTEM-ANI-Document-Q1-2026-Rollout-post-02.17.2027v1.pdf",
+      "_note": "SIPS & STUFF NON-ALCOHOLIC section of the official nutrition guide (as of 02.17.2026v1): Coca-Cola, Coca-Cola Zero Sugar, Diet Coke, Dr Pepper, Gold Peak Sweet Tea, Gold Peak Unsweetened Tea, Lemonade Minute Maid, Sprite, Strawberry Passion Tea, coffee, iced/hot tea, Perrier, Red Bull; kids add Apple Juice, Candy Coolers, milk. A store order page (order.tgifridays.com/menu/738) also lists Freshly Brewed Gold Peak Sweet Black Iced Tea and Strawberry Lemonade. Franchise locations may vary."
+    },
+    "mac": {"status": "yes", "product": "4 Cheese Mac & Cheese (side); Kid's Cheddar Mac & Cheese", "kind": "official", "url": "https://tgifridays.com/wp-content/uploads/2026/02/TGI-Fridays-SYSTEM-ANI-Document-Q1-2026-Rollout-post-02.17.2027v1.pdf", "quote": "4 Cheese Mac & Cheese (Sides); Kid's Cheddar Mac & Cheese without Side", "menu_url": "", "note": "Store order page: 'NEW! 4 Cheddar Mac & Cheese ... Cavatappi pasta in a creamy four cheese sauce' (https://order.tgifridays.com/menu/738)."},
+    "fries": [
+      {"name": "Seasoned Fries", "cut": "unknown", "seasoning": "unknown", "topping": "none", "kind": "official", "url": "https://order.tgifridays.com/menu/738", "quote": "Seasoned Fries  Crispy, seasoned and fried to perfection.", "note": "Officially called seasoned; seasoning not itemized, so not classed as spiced vs salt only."},
+      {"name": "Fries (kids)", "cut": "unknown", "seasoning": "unknown", "topping": "none", "kind": "official", "url": "https://tgifridays.com/wp-content/uploads/2026/02/TGI-Fridays-SYSTEM-ANI-Document-Q1-2026-Rollout-post-02.17.2027v1.pdf", "quote": "Fries (Kid's Sides)"}
+    ],
+    "notes": "A copy of the same 2026 PDF also turned up in search on a look-alike domain (tgiifridays.com, double i) and was not used; the tgifridays.com copy is linked from the official nutrition page. No cheese fries in the 2026 US guide. Older official PDFs (2021/2022 allergen menus) listed Amazing Blazing Pound of Cheese Fries but are outdated."
+  },
+  {
+    "chain": "Culver's",
+    "still_in_business": true,
+    "business_note": "Operating; culvers.com (c) 2026 pages live.",
+    "burger": {
+      "beef": {"status": "offered", "seasoned": "yes", "product": "ButterBurger®", "kind": "official", "url": "https://culvers.com/stories/food-cravings/cooked-to-order-butterburgers-made-just-how-you-like-them", "quote": "The beef is seasoned with a salt and pepper mixture.", "menu_url": "", "note": "Menu: 'Always made to order with fresh, never frozen beef.' (https://www.culvers.com/menu/butterburgers?oloId=126062)"},
+      "turkey": {"status": "not_offered", "product": "", "kind": "official", "url": "https://cdn.culvers.com/menu/docs/guide-nutrition-allergen.pdf", "quote": "", "menu_url": "https://cdn.culvers.com/menu/docs/guide-nutrition-allergen.pdf", "note": "Full Nutrition & Allergen Guide (linked from culvers.com); ButterBurgers and Sandwiches sections list no turkey burger."},
+      "plant": {"status": "offered", "product": "Harvest Veggie Burger", "kind": "official", "url": "https://cdn.culvers.com/menu/docs/guide-nutrition-allergen.pdf", "quote": "Harvest Veggie Burger 610 26 10 0 60 1030 74 5 9 19", "menu_url": "", "note": "Listed under SANDWICHES; also 'Harvest Veggie Burger Value Basket' on a store order page (https://orderonline.culvers.com/menu/plymouth-quinwood). It has 60 mg cholesterol, so it is a veggie patty, not necessarily vegan."}
+    },
+    "drinks": {
+      "Coke": {"status": "offered", "kind": "official", "url": "https://cdn.culvers.com/menu/docs/guide-nutrition-allergen.pdf", "quote": "Coca-Cola®"},
+      "Pepsi": {"status": "not_offered", "kind": "official", "url": "https://cdn.culvers.com/menu/docs/guide-nutrition-allergen.pdf", "quote": ""},
+      "Sprite": {"status": "offered", "kind": "official", "url": "https://cdn.culvers.com/menu/docs/guide-nutrition-allergen.pdf", "quote": "Sprite®"},
+      "7-Up": {"status": "not_offered", "kind": "official", "url": "https://cdn.culvers.com/menu/docs/guide-nutrition-allergen.pdf", "quote": ""},
+      "Mountain Dew": {"status": "not_offered", "kind": "official", "url": "https://cdn.culvers.com/menu/docs/guide-nutrition-allergen.pdf", "quote": "", "note": "Citrus soda is Mello Yello®, not Mountain Dew."},
+      "fruit punch": {"status": "offered", "kind": "official", "url": "https://cdn.culvers.com/menu/docs/guide-nutrition-allergen.pdf", "quote": "Hi-C ® Flashin Fruit Punch, Small 210"},
+      "sweet tea": {"status": "offered", "kind": "official", "url": "https://cdn.culvers.com/menu/docs/guide-nutrition-allergen.pdf", "quote": "Fresh Brewed Sweet Tea"},
+      "lemonade": {"status": "offered", "kind": "official", "url": "https://cdn.culvers.com/menu/docs/guide-nutrition-allergen.pdf", "quote": "Minute Maid ® Lemonade, Small 180"},
+      "Hi-C": {"status": "offered", "kind": "official", "url": "https://cdn.culvers.com/menu/docs/guide-nutrition-allergen.pdf", "quote": "Hi-C ® Flashin Fruit Punch, Small 210"},
+      "Coca-Cola Freestyle": {"status": "unknown", "kind": "", "url": "", "quote": "", "note": "No statement found."},
+      "_menu_url": "https://cdn.culvers.com/menu/docs/guide-nutrition-allergen.pdf",
+      "_note": "Full DRINKS section of Culver's Nutrition & Allergen Guide: Bottled Water, Chocolate Milk, Coca-Cola, Coca-Cola Zero Sugar, Coffee, Culver's Diet Root Beer, Culver's Root Beer, Diet Coke, Diet Dr Pepper, Dr Pepper, Fanta Orange, Fresh Brewed Sweet Tea, Fresh Brewed Unsweetened Iced Tea, Hi-C Flashin Fruit Punch, Mello Yello, Milk, Minute Maid Lemonade, Mott's Apple Juice, Powerade Mountain Berry Blast, Sprite. Store order pages show a generic 'Fountain Drink' and 'Fresh Brewed Iced Tea', so the exact lineup may vary by location."
+    },
+    "mac": {"status": "no", "product": "", "kind": "official", "url": "https://cdn.culvers.com/menu/docs/guide-nutrition-allergen.pdf", "quote": "", "menu_url": "https://cdn.culvers.com/menu/docs/guide-nutrition-allergen.pdf", "note": "No mac & cheese anywhere in the full Nutrition & Allergen Guide (sides, kids' meals or any section); also absent from store order-page Sides and Kids' Meals lists."},
+    "fries": [
+      {"name": "Crinkle Cut Fries", "cut": "crinkle", "seasoning": "unknown", "topping": "none", "kind": "official", "url": "https://cdn.culvers.com/menu/docs/guide-nutrition-allergen.pdf", "quote": "Crinkle Cut Fries (Small, Medium, Large)"},
+      {"name": "Chili Cheddar Fries", "cut": "crinkle", "seasoning": "unknown", "topping": "chili", "kind": "official", "url": "https://cdn.culvers.com/menu/docs/guide-nutrition-allergen.pdf", "quote": "Chili Cheddar Fries", "note": "Topped with chili and cheddar (both); topping field allows one value."}
+    ],
+    "notes": "The Nutrition & Allergen Guide PDF (cdn.culvers.com, linked from culvers.com) was read in full for drinks, sides and sandwiches. The guide gives no patty ingredients; the seasoning wording comes from Culver's own 'Cooked to Order' story page."
+  },
+  {
+    "chain": "Sonic Drive-In",
+    "still_in_business": true,
+    "business_note": "Operating; sonicdrivein.com (c) 2026 menu live.",
+    "burger": {
+      "beef": {"status": "offered", "seasoned": "yes", "product": "SONIC® Cheeseburger; SONIC Smasher™ burgers", "kind": "official", "url": "https://www.sonicdrivein.com/menu/categories/burgers/national-burgers/sonic-cheeseburger/", "quote": "A 100% pure seasoned beef patty layered with melty American cheese, crinkle cut pickles, ketchup, onions, creamy mayo, lettuce, and tomatoes on a golden, toasted bun.", "menu_url": "", "note": "Smasher: 'two patties made with Angus beef, seasoned patties smashed and seared' (https://www.sonicdrivein.com/menu/categories/burgers/national-burgers/original-sonic-smasher/). Seasoning not itemized."},
+      "turkey": {"status": "not_offered", "product": "", "kind": "official", "url": "https://www.sonicdrivein.com/sitemap", "quote": "", "menu_url": "https://www.sonicdrivein.com/sitemap", "note": "Official sitemap lists every national and local burger (SONIC Smashers, SONIC Cheeseburger, SuperSONIC, Jr Double, Hatch Green Chile, etc.); no turkey."},
+      "plant": {"status": "not_offered", "product": "", "kind": "official", "url": "https://www.sonicdrivein.com/sitemap", "quote": "", "menu_url": "https://www.sonicdrivein.com/sitemap", "note": "No veggie, plant-based, Impossible or Beyond item anywhere in the official sitemap."}
+    },
+    "drinks": {
+      "Coke": {"status": "offered", "kind": "official", "url": "https://order.sonicdrivein.com/menu/categories/drinks", "quote": "Soft Drinks * Coca-Cola ® 180 cal"},
+      "Pepsi": {"status": "not_offered", "kind": "official", "url": "https://www.sonicdrivein.com/sitemap", "quote": ""},
+      "Sprite": {"status": "offered", "kind": "official", "url": "https://order.sonicdrivein.com/menu/categories/drinks", "quote": "Sprite ® 170 cal"},
+      "7-Up": {"status": "not_offered", "kind": "official", "url": "https://www.sonicdrivein.com/sitemap", "quote": ""},
+      "Mountain Dew": {"status": "not_offered", "kind": "official", "url": "https://www.sonicdrivein.com/sitemap", "quote": "", "note": "Citrus sodas listed are Mello Yello and Sun Drop (Sun Drop appears to be regional)."},
+      "fruit punch": {"status": "offered", "kind": "official", "url": "https://order.sonicdrivein.com/menu/categories/drinks", "quote": "Hi-C ® Fruit Punch 190 cal", "note": "Sitemap also lists HAWAIIAN PUNCH®."},
+      "sweet tea": {"status": "offered", "kind": "official", "url": "https://www.sonicdrivein.com/menu/burgers", "quote": "Iced Tea  Sweet Iced Tea 170 calories"},
+      "lemonade": {"status": "offered", "kind": "official", "url": "https://www.sonicdrivein.com/menu/burgers", "quote": "All Natural Lemonade 270 calories", "note": "Also Strawberry, Dragon Fruit, Blue Raspberry and Cranberry Lemonade."},
+      "Hi-C": {"status": "offered", "kind": "official", "url": "https://order.sonicdrivein.com/menu/categories/drinks", "quote": "Hi-C ® Fruit Punch 190 cal"},
+      "Coca-Cola Freestyle": {"status": "unknown", "kind": "", "url": "", "quote": "", "note": "No statement found."},
+      "_menu_url": "https://www.sonicdrivein.com/sitemap",
+      "_note": "Official sitemap Sodas: BARQ'S Root Beer, Big Red, Canada Dry, Coca-Cola, Coca-Cola Zero, Cocoberry Cream, Diet Coke, Diet Dr Pepper, Dirty Dr Pepper, Dr Pepper, Fanta Orange, HAWAIIAN PUNCH, Hi-C Fruit Punch, Holiday Creamy Vanilla, Mello Yello, Merry Berry Fizz, Ocean Water, POWERADE, Shark Bite, Sprite Zero, Sprite, Sun Drop, Twisted Flamingo; plus teas and lemonades/limeades. Store pages differ (one store's soft-drink list shows only the core Coca-Cola/Dr Pepper lineup), so regional sodas like Big Red, Sun Drop, Mello Yello vary by location."
+    },
+    "mac": {"status": "no", "product": "", "kind": "official", "url": "https://www.sonicdrivein.com/sitemap", "quote": "", "menu_url": "https://www.sonicdrivein.com/sitemap", "note": "Official sitemap Snacks & Sides: Ched 'R' Peppers, Cheese Groovy Fries, Cheese Tots, Chili Cheese Groovy Fries, Chili Cheese Tots, Groovy Fries, Mozzarella Sticks, Onion Rings, Tots; Snacks: Corn Dog, Premium Chicken Bites, Soft Pretzel Twist. No mac & cheese anywhere on the sitemap."},
+    "fries": [
+      {"name": "Groovy Fries", "cut": "unknown", "seasoning": "salt only", "topping": "none", "kind": "official", "url": "https://www.sonicdrivein.com/menu/categories/snacks-sides/sides/groovy-fries/", "quote": "Fried thin and golden brown with grooves designed for dipping! They're served hot, crispy, and perfectly salted.", "note": "Thin and grooved; not clearly one of the listed cuts (possibly crinkle/ridged), so left unknown."},
+      {"name": "Cheese Groovy Fries", "cut": "unknown", "seasoning": "salt only", "topping": "cheese", "kind": "official", "url": "https://www.sonicdrivein.com/sitemap", "quote": "Cheese Groovy Fries"},
+      {"name": "Chili Cheese Groovy Fries", "cut": "unknown", "seasoning": "salt only", "topping": "chili", "kind": "official", "url": "https://www.sonicdrivein.com/sitemap", "quote": "Chili Cheese Groovy Fries", "note": "Chili and cheese; topping field allows one value. Item page body did not load."}
+    ],
+    "notes": "Chili Cheese Groovy Fries item page returned only cookie text. Sonic also sells Tots (not fries)."
+  }
+]

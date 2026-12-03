@@ -1,0 +1,500 @@
+[
+ {
+  "chain": "Popeyes",
+  "still_in_business": true,
+  "business_note": "Operating; current online menu and Nov 2026 allergen guide.",
+  "burger": {
+   "beef": {
+    "status": "not_offered",
+    "seasoned": "unknown",
+    "product": "",
+    "kind": "official",
+    "url": "",
+    "quote": "",
+    "menu_url": "https://www.popeyes.com/menu/section/c694272a-6591-45a0-aa4f-6ea00f24ec48",
+    "note": "Full popeyes.com menu (Limited Time, Sandwiches, Bundle, Signature Chicken, Tenders, Wraps, Wings, Seafood, Family, Sides & Sweets, $5 Faves, Drinks, Kids, Sauces) lists no burger of any kind."
+   },
+   "turkey": {
+    "status": "not_offered",
+    "product": "",
+    "kind": "official",
+    "url": "",
+    "quote": "",
+    "menu_url": "https://www.popeyes.com/menu/section/c694272a-6591-45a0-aa4f-6ea00f24ec48",
+    "note": "No turkey burger on full menu. A seasonal Cajun Turkey (whole turkey, not a patty) appears in the allergen guide."
+   },
+   "plant": {
+    "status": "not_offered",
+    "product": "",
+    "kind": "official",
+    "url": "",
+    "quote": "",
+    "menu_url": "https://www.popeyes.com/menu/section/c694272a-6591-45a0-aa4f-6ea00f24ec48",
+    "note": "No plant-based patty on full menu."
+   }
+  },
+  "drinks": {
+   "Coke": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.popeyes.com/menu/section/c694272a-6591-45a0-aa4f-6ea00f24ec48",
+    "quote": "Small Fountain Drink 16oz fountain drink. Coca Cola®"
+   },
+   "Pepsi": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://plk-use1-prod.sites.rbictg.com/nutrition/Popeyes_US_Allergen.pdf",
+    "quote": "Pepsi®"
+   },
+   "Sprite": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://plk-use1-prod.sites.rbictg.com/nutrition/Popeyes_US_Allergen.pdf",
+    "quote": "Sprite®"
+   },
+   "7-Up": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://plk-use1-prod.sites.rbictg.com/nutrition/Popeyes_US_Allergen.pdf",
+    "quote": ""
+   },
+   "Mountain Dew": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://plk-use1-prod.sites.rbictg.com/nutrition/Popeyes_US_Allergen.pdf",
+    "quote": "Mountain Dew®"
+   },
+   "fruit punch": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://plk-use1-prod.sites.rbictg.com/nutrition/Popeyes_US_Allergen.pdf",
+    "quote": "Hawaiian® Punch"
+   },
+   "sweet tea": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.popeyes.com/menu/section/c694272a-6591-45a0-aa4f-6ea00f24ec48",
+    "quote": "Cane Sweeeet Tea Fresh-brewed iced tea sweetened with Cane Sugar"
+   },
+   "lemonade": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.popeyes.com/menu/section/c694272a-6591-45a0-aa4f-6ea00f24ec48",
+    "quote": "Cane Sweeeet Lemonade Classic premium lemonade made with cane sugar"
+   },
+   "Hi-C": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://plk-use1-prod.sites.rbictg.com/nutrition/Popeyes_US_Allergen.pdf",
+    "quote": ""
+   },
+   "Coca-Cola Freestyle": {
+    "status": "unknown",
+    "kind": "official",
+    "url": "",
+    "quote": ""
+   },
+   "_menu_url": "https://plk-use1-prod.sites.rbictg.com/nutrition/Popeyes_US_Allergen.pdf (BEVERAGES list in the official US allergen guide, Nov 2026, linked from https://www.popeyes.com/nutritional-information); also https://www.popeyes.com/menu/section/c694272a-6591-45a0-aa4f-6ea00f24ec48 Drinks section",
+   "_note": "Allergen guide beverage list: \"Coca-Cola®, Diet Coke®, Sprite®, Fanta® Strawberry, Fanta® Orange, Hawaiian® Punch, Mountain Dew®, Pepsi®, Diet Pepsi®, Dr. Pepper®, Unsweetened Tea, Sweet Tea, Minute Maid® Lemonade, Premium Lemonades (Classic and Flavored)\". It mixes Coca-Cola and PepsiCo brands, so each restaurant's fountain is likely one or the other; guide says product availability may vary by location. 7-Up and Hi-C absent from that list. No Freestyle statement found. The allergen PDF is hosted on plk-use1-prod.sites.rbictg.com (parent company RBI's host) but linked from popeyes.com; treated as official."
+  },
+  "mac": {
+   "status": "yes",
+   "product": "Homestyle Mac & Cheese",
+   "kind": "official",
+   "url": "https://www.popeyes.com/menu/section/c694272a-6591-45a0-aa4f-6ea00f24ec48",
+   "quote": "Homestyle Mac & Cheese Creamy mac & cheese with baked topping.",
+   "menu_url": "https://www.popeyes.com/menu/section/c694272a-6591-45a0-aa4f-6ea00f24ec48",
+   "note": "Also listed in the allergen guide."
+  },
+  "fries": [
+   {
+    "name": "Cajun Fries",
+    "cut": "unknown",
+    "seasoning": "spiced",
+    "topping": "none",
+    "kind": "official",
+    "url": "https://www.popeyes.com/menu/section/c694272a-6591-45a0-aa4f-6ea00f24ec48",
+    "quote": "Cajun Fries Crispy seasoned Cajun fries."
+   }
+  ],
+  "notes": "WebFetch of popeyes.com/nutritional-information returned only meta tags; Parallel fetch worked. curl to popeyes.com and rbictg.com blocked by local proxy (403). Nutrition PDF https://plk-use1-prod.sites.rbictg.com/nutrition/PLK_Nutrition.pdf not read."
+ },
+ {
+  "chain": "Denny's",
+  "still_in_business": true,
+  "business_note": "Operating; current online menu and Oct 2026 nutrition/allergen guides.",
+  "burger": {
+   "beef": {
+    "status": "offered",
+    "seasoned": "unknown",
+    "product": "Burgers (e.g. Avocado Queso Pico, Slamburger, Single/Double Cheeseburger)",
+    "kind": "official",
+    "url": "https://dennys.com/menu",
+    "quote": "A 6 oz. 100% all-beef patty",
+    "menu_url": "https://dennys.com/menu",
+    "note": "No statement found that salt/pepper/seasoning is added to the patty. Allergen guide notes grills are seasoned: \"We season our grills with oil from our fryers and with bacon\" - that is grill seasoning, not patty seasoning."
+   },
+   "turkey": {
+    "status": "not_offered",
+    "product": "",
+    "kind": "official",
+    "url": "",
+    "quote": "",
+    "menu_url": "https://dennys.com/menu (Burgers section)",
+    "note": "Burgers section has no turkey burger; turkey appears only in a club sandwich, the Super Bird and the Turkey & Dressing Dinner."
+   },
+   "plant": {
+    "status": "offered",
+    "product": "Dr. Praeger's Veggie Patty",
+    "kind": "official",
+    "url": "https://dennys.com/sites/default/files/2026-11/OCT26FallCoreNutritionGuide.pdf",
+    "quote": "Dr. Praeger's Veggie Patty",
+    "menu_url": "https://dennys.com/menu",
+    "note": "Listed in the BURGERS section of the Oct 2026 nutrition guide and in the Oct 2026 allergen guide (\"Dr. Praeger's ® Veggie Patty\"); not shown as a named burger on the online menu, so likely a patty substitution. Not stated to be fully plant-based/vegan."
+   }
+  },
+  "drinks": {
+   "Coke": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://dennys.com/sites/default/files/2026-11/OCT26FallCoreNutritionGuide.pdf",
+    "quote": "Coca-Cola"
+   },
+   "Pepsi": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://dennys.com/sites/default/files/2026-11/OCT26FallCoreNutritionGuide.pdf",
+    "quote": ""
+   },
+   "Sprite": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://dennys.com/sites/default/files/2026-11/OCT26FallCoreNutritionGuide.pdf",
+    "quote": "Sprite"
+   },
+   "7-Up": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://dennys.com/sites/default/files/2026-11/OCT26FallCoreNutritionGuide.pdf",
+    "quote": ""
+   },
+   "Mountain Dew": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://dennys.com/sites/default/files/2026-11/OCT26FallCoreNutritionGuide.pdf",
+    "quote": ""
+   },
+   "fruit punch": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://dennys.com/sites/default/files/2026-11/OCT26FallCoreNutritionGuide.pdf",
+    "quote": "Hi-C ® Fruit Punch"
+   },
+   "sweet tea": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://dennys.com/sites/default/files/2026-11/OCT26FallAllergenGuide.pdf",
+    "quote": "Freshly Brewed Iced Tea, sweet or unsweet"
+   },
+   "lemonade": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://dennys.com/menu",
+    "quote": "Minute Maid® Lemonade Premium Minute Maid® lemonades are made with real lemons and natural flavors."
+   },
+   "Hi-C": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://dennys.com/sites/default/files/2026-11/OCT26FallCoreNutritionGuide.pdf",
+    "quote": "Hi-C ® Fruit Punch"
+   },
+   "Coca-Cola Freestyle": {
+    "status": "unknown",
+    "kind": "official",
+    "url": "",
+    "quote": ""
+   },
+   "_menu_url": "https://dennys.com/sites/default/files/2026-11/OCT26FallCoreNutritionGuide.pdf (Oct 2026 nutrition guide soft-drink list); also https://dennys.com/menu Beverages section",
+   "_note": "Nutrition guide soft drinks: Barq's Root Beer, Coca-Cola, Coca-Cola Zero Sugar, Diet Coke, Dr Pepper, Fanta Orange, Hi-C Fruit Punch, Mello Yello, Sprite; plus Iced Tea (Unsweet / Sweet), Lemonade, Strawberry Lemonade. Allergen guide: \"Soft Drinks: Coke, Diet Coke, Coke Zero Sprite, Dr. Pepper, Barq's Root Beer Hi-C, Fanta, Mello Yello\". No Freestyle statement found."
+  },
+  "mac": {
+   "status": "yes",
+   "product": "Mac & Cheese (Kids, Kraft)",
+   "kind": "official",
+   "url": "https://dennys.com/menu",
+   "quote": "Kraft® Macaroni & Cheese",
+   "menu_url": "https://dennys.com/menu",
+   "note": "On the Kids menu; nutrition guide lists \"Jr. Mac & Cheese\"."
+  },
+  "fries": [
+   {
+    "name": "Seasoned Fries",
+    "cut": "unknown",
+    "seasoning": "unknown",
+    "topping": "none",
+    "kind": "official",
+    "url": "https://dennys.com/menu",
+    "quote": "Side of Seasoned Fries"
+   },
+   {
+    "name": "French Fries",
+    "cut": "shoestring",
+    "seasoning": "unknown",
+    "topping": "none",
+    "kind": "official",
+    "url": "https://dennys.com/menu",
+    "quote": "Side of Matchstick French Fries."
+   },
+   {
+    "name": "Wavy-cut fries",
+    "cut": "unknown",
+    "seasoning": "unknown",
+    "topping": "none",
+    "kind": "official",
+    "url": "https://dennys.com/menu",
+    "quote": "Served with wavy-cut fries"
+   }
+  ],
+  "notes": "Seasoned Fries: the site says seasoned but names no blend, so seasoning=unknown (likely spiced, not confirmed). Wavy-cut fries come with sliders/Super Bird; wavy is a ridged cut close to crinkle but left unknown."
+ },
+ {
+  "chain": "IHOP",
+  "still_in_business": true,
+  "business_note": "Operating; current online menu.",
+  "burger": {
+   "beef": {
+    "status": "offered",
+    "seasoned": "unknown",
+    "product": "Ultimate Steakburgers (e.g. The Classic)",
+    "kind": "official",
+    "url": "https://www.ihop.com/en/menu/ultimate-steakburgers",
+    "quote": "All-natural 100% USDA Choice Black Angus Beef Patty on a brioche bun.",
+    "menu_url": "https://www.ihop.com/menus/main-menu",
+    "note": "No statement on added seasoning found. Ingredient lists are in IHOP's Nutritionix-hosted calculator (restaurant.nutritionix.com/ihop), which is JS-only and was not read."
+   },
+   "turkey": {
+    "status": "not_offered",
+    "product": "",
+    "kind": "official",
+    "url": "",
+    "quote": "",
+    "menu_url": "https://www.ihop.com/menus/main-menu (Ultimate Steakburgers & Sandwiches section)",
+    "note": "Section lists Bacon Avocado Ranch, The Classic, The Classic with Bacon, Cowboy BBQ, Jalapeño Kick, Big Brunch, Classic Chicken Sandwich, Cali Roasted Turkey Melt (sliced turkey, not a patty), Philly Cheese Steak Stacker."
+   },
+   "plant": {
+    "status": "not_offered",
+    "product": "",
+    "kind": "official",
+    "url": "",
+    "quote": "",
+    "menu_url": "https://www.ihop.com/menus/main-menu",
+    "note": "No plant patty on main menu; IHOP vegan/vegetarian guide (3/30/2026) https://www.ihop.com/-/media/ihop/files/ihop-vegan-and-vegetarian-guide.pdf lists none either. Some dual-branded IHOP/Applebee's locations also sell Applebee's burgers."
+   }
+  },
+  "drinks": {
+   "Coke": {
+    "status": "unknown",
+    "kind": "official",
+    "url": "",
+    "quote": ""
+   },
+   "Pepsi": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.ihop.com/en/menu/beverages/fountain-drinks",
+    "quote": "Pepsi® Fountain Drinks: 30 oz. Pepsi®, Pepsi® Zero Sugar, Mountain Dew®, Starry™, Dr Pepper®"
+   },
+   "Sprite": {
+    "status": "unknown",
+    "kind": "official",
+    "url": "",
+    "quote": ""
+   },
+   "7-Up": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://www.ihop.com/en/menu/beverages/fountain-drinks",
+    "quote": ""
+   },
+   "Mountain Dew": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.ihop.com/en/menu/beverages/fountain-drinks",
+    "quote": "Mountain Dew®"
+   },
+   "fruit punch": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://www.ihop.com/en/menu/beverages/fountain-drinks",
+    "quote": ""
+   },
+   "sweet tea": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.ihop.com/en/menu/beverages/lunch-dinner-beverage-bundle",
+    "quote": "Sweet Tea"
+   },
+   "lemonade": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.ihop.com/en/menu/beverages/tea-and-lemonade",
+    "quote": "Lemonade"
+   },
+   "Hi-C": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://www.ihop.com/en/menu/beverages/fountain-drinks",
+    "quote": ""
+   },
+   "Coca-Cola Freestyle": {
+    "status": "unknown",
+    "kind": "official",
+    "url": "",
+    "quote": ""
+   },
+   "_menu_url": "https://www.ihop.com/en/menu/beverages/fountain-drinks and https://www.ihop.com/en/menu/beverages/tea-and-lemonade (beverage pages shown for one location, Council Bluffs, IA)",
+   "_note": "LOCATION-SPECIFIC: the fountain page showed one store's Pepsi fountain. The site's trademark footer also names Coca-Cola, Diet Coke and Sprite, so some locations may pour Coke products; Coke/Sprite left unknown. 7-Up, fruit punch and Hi-C absent from that store's fountain and tea/lemonade lists. Tea & Lemonade page: Lemonade, Strawberry Lemonade, Blue Raspberry Lemonade, Unsweetened Iced Tea, Raspberry Iced Tea, Lemonade Iced Tea; Sweet Tea appears on the lunch/dinner beverage bundle page. No Freestyle statement found."
+  },
+  "mac": {
+   "status": "yes",
+   "product": "Kraft Mac & Cheese (Kids)",
+   "kind": "official",
+   "url": "https://www.ihop.com/menus/main-menu",
+   "quote": "Kraft® Mac & Cheese",
+   "menu_url": "https://www.ihop.com/menus/main-menu",
+   "note": "Kids Menu."
+  },
+  "fries": [
+   {
+    "name": "French Fries",
+    "cut": "unknown",
+    "seasoning": "unknown",
+    "topping": "none",
+    "kind": "official",
+    "url": "https://www.ihop.com/en/menu/breakfast-sides/french-fries",
+    "quote": "French Fries"
+   }
+  ],
+  "notes": "French Fries page gives no description. An older (2023) IHOP veg guide said \"French Fries (no seasoning salt)\", implying seasoning salt is normally added; not current, so seasoning left unknown."
+ },
+ {
+  "chain": "Cracker Barrel",
+  "still_in_business": true,
+  "business_note": "Operating; current online menu.",
+  "burger": {
+   "beef": {
+    "status": "offered",
+    "seasoned": "yes",
+    "product": "Barrel Cheeseburger / Barrel Bacon Cheeseburger / The Breakfast Burger",
+    "kind": "official",
+    "url": "https://www.crackerbarrel.com/menupdfs/STORE_319_LD_MENU_EN.pdf",
+    "quote": "Our juicy grilled-to-order patty is seasoned and seared",
+    "menu_url": "https://www.crackerbarrel.com/menu/sandwiches-salads-more",
+    "note": "CAVEAT: the 'seasoned' wording is from a store-level menu PDF on crackerbarrel.com that appears dated (form code L10_0322, i.e. ~March 2022; burger listed at 990 cal with Duke's mayo). The current product page says only \"Half pound of 100% pure ground beef grilled to order** topped with Colby cheese, mayo, lettuce and tomato on a toasted buttermilk bun\" (https://www.crackerbarrel.com/menu/sandwiches-salads-more/sandwiches-burgers/barrel-cheeseburger?productid=89594722) and does not mention seasoning. Downgrade to unknown if only current pages should count."
+   },
+   "turkey": {
+    "status": "not_offered",
+    "product": "",
+    "kind": "official",
+    "url": "",
+    "quote": "",
+    "menu_url": "https://www.crackerbarrel.com/menu/sandwiches-salads-more (full Sandwiches & Burgers list)",
+    "note": "List: Country Fried Turkey Sandwich (fried turkey, not a patty), The Breakfast Burger, Barrel Bacon Cheeseburger, Homestyle Grilled/Fried Chicken Sandwich, Barrel Cheeseburger."
+   },
+   "plant": {
+    "status": "not_offered",
+    "product": "",
+    "kind": "official",
+    "url": "",
+    "quote": "",
+    "menu_url": "https://www.crackerbarrel.com/menu/sandwiches-salads-more",
+    "note": "No plant patty; only a Country Vegetable Plate (sides)."
+   }
+  },
+  "drinks": {
+   "Coke": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.crackerbarrel.com/menu/drinks",
+    "quote": "Coca-Cola®"
+   },
+   "Pepsi": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://www.crackerbarrel.com/menu/drinks",
+    "quote": ""
+   },
+   "Sprite": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.crackerbarrel.com/menu/drinks",
+    "quote": "Sprite"
+   },
+   "7-Up": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://www.crackerbarrel.com/menu/drinks",
+    "quote": ""
+   },
+   "Mountain Dew": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://www.crackerbarrel.com/menu/drinks",
+    "quote": ""
+   },
+   "fruit punch": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://www.crackerbarrel.com/menu/drinks",
+    "quote": ""
+   },
+   "sweet tea": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.crackerbarrel.com/menu/drinks",
+    "quote": "Sweet Tea"
+   },
+   "lemonade": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.crackerbarrel.com/menu/drinks",
+    "quote": "Old-Fashioned Lemonade"
+   },
+   "Hi-C": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://www.crackerbarrel.com/menu/drinks",
+    "quote": ""
+   },
+   "Coca-Cola Freestyle": {
+    "status": "unknown",
+    "kind": "official",
+    "url": "",
+    "quote": ""
+   },
+   "_menu_url": "https://www.crackerbarrel.com/menu/drinks (full drinks menu: Sodas, Teas & Lemonade, Coffee, Milk & Juices)",
+   "_note": "Sodas: Coca-Cola, Diet Coke, Coca-Cola Zero Sugar, Sprite, Cherry Coke, Dr Pepper, Mello Yello, Ginger Ale, Bottled Root Beer. Site: \"Choose a location to see your store's pricing and availability\" and \"Menu items and prices may vary by location.\" No Freestyle statement found."
+  },
+  "mac": {
+   "status": "yes",
+   "product": "Macaroni & Cheese (also Bacon Macaroni & Cheese)",
+   "kind": "official",
+   "url": "https://www.crackerbarrel.com/menu/sandwiches-salads-more/sandwiches-burgers/barrel-cheeseburger?productid=89594722",
+   "quote": "Macaroni & Cheese 260 calories",
+   "menu_url": "https://www.crackerbarrel.com/menu/sandwiches-salads-more",
+   "note": "Side choice on burger/entree pages."
+  },
+  "fries": [
+   {
+    "name": "Steak Fries",
+    "cut": "thick",
+    "seasoning": "unknown",
+    "topping": "none",
+    "kind": "official",
+    "url": "https://www.crackerbarrel.com/menu/sandwiches-salads-more/sandwiches-burgers/barrel-cheeseburger?productid=89594722",
+    "quote": "Steak Fries 380 calories"
+   }
+  ],
+  "notes": "Cut 'thick' inferred from the name 'Steak Fries' (steak fries are a thick cut); no description of seasoning. Nutrition & allergen guides are linked from https://www.crackerbarrel.com/nutrition but were not read; a 2024 nutrition PDF surfaced on a non-crackerbarrel.com host (azurefd.net) and was not used."
+ }
+]

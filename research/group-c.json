@@ -1,0 +1,254 @@
+[
+  {
+    "chain": "Carl's Jr.",
+    "still_in_business": true,
+    "business_note": "carlsjr.com/about-us: \"more than 1,000 locations across the U.S.\"; product pages carry \"©2026 Carl's Jr. Restaurants LLC\".",
+    "burger": {
+      "beef": {
+        "status": "offered",
+        "seasoned": "unknown",
+        "product": "Famous Star (and other Charbroiled Burgers)",
+        "kind": "official",
+        "url": "https://www.carlsjr.com/menu/charbroiled-burgers/single-famous-star",
+        "quote": "Savor an all-beef patty—cooked on the grill right when you order",
+        "menu_url": "https://www.carlsjr.com/getContentAsset/86ac3f5e-5c97-4a18-9e27-7a6d62a9148f/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/cj-25w5-sys_np-dig-1120x3000_r0.pdf?language=en-US",
+        "note": "No current official US ingredient statement found. Old US Carl's Jr. ingredient guides (2015, 2018) on third-party hosts (doczz.net, biorganic.blog, fastfoodinusa.com; secondary and outdated) list 'Beef Patty 100% Pure Ground Beef.' with nothing added, and an Angus patty with 'Black Angus Beef, Salt, Sodium Phosphate, and Spices'. Not used for the verdict, so seasoned stays unknown."
+      },
+      "turkey": {
+        "status": "not_offered",
+        "product": "",
+        "kind": "official",
+        "url": "",
+        "quote": "",
+        "menu_url": "https://www.carlsjr.com/getContentAsset/86ac3f5e-5c97-4a18-9e27-7a6d62a9148f/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/cj-25w5-sys_np-dig-1120x3000_r0.pdf?language=en-US",
+        "note": "Official nutrition PDF (2025 menu, 'cj-25w5') CHARBROILED BURGERS section lists only beef burgers (Famous Star, Western Bacon Cheeseburger, Guacamole Bacon, Big Carl, El Diablo, Zucchini Star, California Classic Double Cheeseburger, Jalapeño Double Cheeseburger, Double Cheeseburger, Big Cheeseburger); no turkey. carlsjr.com/full-menu also lists none. Turkey burgers existed in old guides (2015) but are gone."
+      },
+      "plant": {
+        "status": "unknown",
+        "product": "Beyond Burger patty swap (status unclear)",
+        "kind": "official",
+        "url": "https://www.carlsjr.com/beyond-meat",
+        "quote": "You can Go Beyond® on any of your favorite Carl's Jr sandwiches by swapping the Beyond Burger® patty",
+        "menu_url": "https://www.carlsjr.com/getContentAsset/86ac3f5e-5c97-4a18-9e27-7a6d62a9148f/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/cj-25w5-sys_np-dig-1120x3000_r0.pdf?language=en-US",
+        "note": "Official sources conflict: the /beyond-meat page (footer © 2010-2024, looks stale) still offers the Beyond swap, but the current official nutrition PDF and carlsjr.com/full-menu list no Beyond/plant item. VegNews (secondary) reports 'the Beyond Famous Star is no more'. Likely discontinued; marked unknown because of the conflicting official page. Could reasonably be set to not_offered from the current nutrition PDF."
+      }
+    },
+    "drinks": {
+      "Coke": {"status": "offered", "kind": "official", "url": "https://www.carlsjr.com/getContentAsset/86ac3f5e-5c97-4a18-9e27-7a6d62a9148f/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/cj-25w5-sys_np-dig-1120x3000_r0.pdf?language=en-US", "quote": "Coca-Cola®"},
+      "Pepsi": {"status": "not_offered", "kind": "official", "url": "", "quote": ""},
+      "Sprite": {"status": "offered", "kind": "official", "url": "https://www.carlsjr.com/getContentAsset/86ac3f5e-5c97-4a18-9e27-7a6d62a9148f/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/cj-25w5-sys_np-dig-1120x3000_r0.pdf?language=en-US", "quote": "Sprite®"},
+      "7-Up": {"status": "not_offered", "kind": "official", "url": "", "quote": ""},
+      "Mountain Dew": {"status": "not_offered", "kind": "official", "url": "", "quote": ""},
+      "fruit punch": {"status": "offered", "kind": "official", "url": "https://www.carlsjr.com/getContentAsset/86ac3f5e-5c97-4a18-9e27-7a6d62a9148f/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/cj-25w5-sys_np-dig-1120x3000_r0.pdf?language=en-US", "quote": "Hi-C® Fruit Punch"},
+      "sweet tea": {"status": "offered", "kind": "official", "url": "https://www.carlsjr.com/getContentAsset/86ac3f5e-5c97-4a18-9e27-7a6d62a9148f/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/cj-25w5-sys_np-dig-1120x3000_r0.pdf?language=en-US", "quote": "Sweetened Iced Tea"},
+      "lemonade": {"status": "offered", "kind": "official", "url": "https://www.carlsjr.com/menu/beverages", "quote": "Hand-Crafted Lemonade"},
+      "Hi-C": {"status": "offered", "kind": "official", "url": "https://www.carlsjr.com/getContentAsset/86ac3f5e-5c97-4a18-9e27-7a6d62a9148f/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/cj-25w5-sys_np-dig-1120x3000_r0.pdf?language=en-US", "quote": "Hi-C® Fruit Punch"},
+      "Coca-Cola Freestyle": {"status": "unknown", "kind": "", "url": "", "quote": ""},
+      "_menu_url": "https://www.carlsjr.com/getContentAsset/86ac3f5e-5c97-4a18-9e27-7a6d62a9148f/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/cj-25w5-sys_np-dig-1120x3000_r0.pdf?language=en-US",
+      "_note": "BEVERAGES section of the official carlsjr.com nutrition PDF (2025): Barq's Root Beer, Coca-Cola, Coca-Cola Cherry, Coca-Cola Zero, Diet Coke, Diet Dr Pepper, Dr Pepper, Fanta Orange, Fanta Strawberry, Fuze Raspberry Iced Tea, Hand-Crafted Lemonade, Hand-Crafted Strawberry Lemonade, Hi-C Fruit Punch, Minute Maid Zero Sugar Lemonade, Powerade Mountain Berry Blast, Sprite, Sweetened Iced Tea. A Coca-Cola fountain lineup; Pepsi, 7-Up and Mountain Dew are absent. carlsjr.com/menu/beverages also shows Frozen Lemonade. Nothing official says Freestyle machines are used (absence is not proof, so unknown). Site footer: 'Featured products available at participating locations only.' Monster 'Star Energy' drinks are a limited-time item."
+    },
+    "mac": {
+      "status": "no",
+      "product": "",
+      "kind": "official",
+      "url": "",
+      "quote": "",
+      "menu_url": "https://www.carlsjr.com/getContentAsset/86ac3f5e-5c97-4a18-9e27-7a6d62a9148f/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/cj-25w5-sys_np-dig-1120x3000_r0.pdf?language=en-US",
+      "note": "Official nutrition PDF SIDES section: Natural-Cut Fries, Waffle Fries, Onion Rings, Jalapeño POPPERS Bites, Fried Zucchini. carlsjr.com/full-menu sides match. No mac & cheese."
+    },
+    "fries": [
+      {"name": "Natural-Cut French Fries", "cut": "unknown", "seasoning": "unknown", "topping": "none", "kind": "official", "url": "https://www.carlsjr.com/full-menu", "quote": "Natural-Cut French Fries"},
+      {"name": "Waffle Fries", "cut": "waffle", "seasoning": "unknown", "topping": "none", "kind": "official", "url": "https://www.carlsjr.com/full-menu", "quote": "Waffle Fries"}
+    ],
+    "notes": "Current official nutrition PDF ('This information is current as of June 24, 2025', 2025 menu) used as the complete official list. The /beyond-meat page appears stale. No official US ingredient list for the patty was found; AU/NZ Carl's Jr. documents were ignored (non-US)."
+  },
+  {
+    "chain": "Whataburger",
+    "still_in_business": true,
+    "business_note": "stories.whataburger.com press kit: '1,200+ restaurants in 17 states'; press releases through 2025.",
+    "burger": {
+      "beef": {
+        "status": "offered",
+        "seasoned": "unknown",
+        "product": "Whataburger (beef patties)",
+        "kind": "official",
+        "url": "https://www.whataburger.com/food/nutrition",
+        "quote": "Two 100% beef patties",
+        "menu_url": "https://wbimageserver.whataburger.com/Nutrition.pdf",
+        "note": "No official ingredient statement for the patty found on whataburger.com. Secondary sources say salt and pepper are used: prufapp.com lists 'Special Seasoning: Salt (yellow prussiate of soda added) and pepper' with the beef patty, and an old (2001) Whataburger ingredient list reposted on pdfpills.com says 'Seasoning, Special (used for seasoning beef patties and eggs) A blend of salt ... and pepper.' Likely seasoned, but only secondary/old evidence, so left unknown."
+      },
+      "turkey": {
+        "status": "unknown",
+        "product": "",
+        "kind": "official",
+        "url": "",
+        "quote": "",
+        "menu_url": "https://wbimageserver.whataburger.com/Nutrition.pdf",
+        "note": "The only complete official item list found is the Whataburger nutrition PDF ('Nutritional information as of March 29, 2021'), which lists no turkey burger. It is not current, so not marked not_offered. Very likely not offered."
+      },
+      "plant": {
+        "status": "unknown",
+        "product": "",
+        "kind": "official",
+        "url": "",
+        "quote": "",
+        "menu_url": "https://wbimageserver.whataburger.com/Nutrition.pdf",
+        "note": "2021 official nutrition PDF lists no plant/veggie patty; only a 'Grilled Veggie Wrap * (Limited Market Only)' (a wrap, not a patty). Not current, so left unknown. Very likely no plant patty."
+      }
+    },
+    "drinks": {
+      "Coke": {"status": "offered", "kind": "official", "url": "https://wbimageserver.whataburger.com/Nutrition.pdf", "quote": "Coca-Cola® Classic"},
+      "Pepsi": {"status": "unknown", "kind": "", "url": "", "quote": ""},
+      "Sprite": {"status": "offered", "kind": "official", "url": "https://wbimageserver.whataburger.com/Nutrition.pdf", "quote": "Sprite®"},
+      "7-Up": {"status": "unknown", "kind": "", "url": "", "quote": ""},
+      "Mountain Dew": {"status": "unknown", "kind": "", "url": "", "quote": ""},
+      "fruit punch": {"status": "offered", "kind": "official", "url": "https://wbimageserver.whataburger.com/Nutrition.pdf", "quote": "POWERADE® Fruit Punch"},
+      "sweet tea": {"status": "offered", "kind": "official", "url": "https://wbimageserver.whataburger.com/Nutrition.pdf", "quote": "Small Sweet Tea (20 fl oz)"},
+      "lemonade": {"status": "offered", "kind": "official", "url": "https://wbimageserver.whataburger.com/Nutrition.pdf", "quote": "Minute Maid® Light Lemonade"},
+      "Hi-C": {"status": "offered", "kind": "official", "url": "https://wbimageserver.whataburger.com/Nutrition.pdf", "quote": "Hi-C® Orange Lavaburst"},
+      "Coca-Cola Freestyle": {"status": "unknown", "kind": "", "url": "", "quote": ""},
+      "_menu_url": "https://wbimageserver.whataburger.com/Nutrition.pdf",
+      "_note": "Soft-drink list from the official 2021 nutrition PDF (whataburger.com subdomain): Coca-Cola Classic, Diet Coke, Coke Zero, Caffeine Free Diet Coke, Cherry Coke, Sprite, Dr Pepper, Diet Dr Pepper, Barq's Root Beer, Minute Maid Light Lemonade, POWERADE Mountain Blast, POWERADE Fruit Punch, Hi-C Orange Lavaburst, Hi-C Poppin' Pink Lemonade, Fanta Orange, Fanta Strawberry, Mello Yello, Fuze Raspberry Tea, Pibb Xtra; plus Sweet Tea. A Coca-Cola lineup. Pepsi/7-Up/Mountain Dew are absent from it, but the list dates from 2021 and the current menu board (whataburger.com/food/nutrition) just says 'Soft Drinks' with no brands, so they are left unknown (very likely not offered). 'Fruit punch' is Powerade Fruit Punch (a sports drink), not Hi-C Fruit Punch; Hi-C here is Orange Lavaburst / Poppin' Pink Lemonade. Newer drinks per stories.whataburger.com: Whatafreshers and a craft lemonade (2025). Menu board: 'PRICES, MENU OFFERINGS AND OPERATING HOURS MAY VARY BY LOCATION.' No official mention of Freestyle."
+    },
+    "mac": {
+      "status": "no",
+      "product": "",
+      "kind": "official",
+      "url": "",
+      "quote": "",
+      "menu_url": "https://www.whataburger.com/food/nutrition",
+      "note": "Live menu board on whataburger.com/food/nutrition (© 2022) shows sides French Fries, Onion Rings, Apple Slices; the 2021 official nutrition PDF SIDES match (fries in three sizes, Onion Rings, Apple Slices). No mac & cheese."
+    },
+    "fries": [
+      {"name": "French Fries", "cut": "unknown", "seasoning": "unknown", "topping": "none", "kind": "official", "url": "https://www.whataburger.com/food/nutrition", "quote": "French Fries"}
+    ],
+    "notes": "Most recent complete official item list found is the 2021 nutrition PDF; whataburger.com menu pages are partly JS and the 2022 menu board names categories without drink brands. Secondary prufapp.com lists 'Fry Salt' for fries (not used). No current official patty ingredient statement found."
+  },
+  {
+    "chain": "Smashburger",
+    "still_in_business": true,
+    "business_note": "Still operating in the US: https://smashburger.com/locations/us shows '153 Open and Coming Soon Locations in United States' and '©2026 Smashburger, Inc.'; PR Newswire (secondary, 2026-09-30) announced a New York Pastrami lineup 'Available for a limited time at participating locations nationwide'. The chain is much smaller than at its peak.",
+    "burger": {
+      "beef": {
+        "status": "offered",
+        "seasoned": "yes",
+        "product": "Classic Smash (and other Smashburgers)",
+        "kind": "official",
+        "url": "http://smashburger.com/",
+        "quote": "From our custom burger spice blend to every carefully selected topping, each ingredient is chosen for maximum flavor impact",
+        "menu_url": "https://smashburger.com/menu/smashburgers",
+        "note": "Beef: 'crafted with Certified Angus Beef®' (smashburger.com/menu/smashburgers). Seasoning: the homepage mentions a 'custom burger spice blend', and smashburger.com/faq says flavor comes from 'Certified Angus Beef®, seasonings, cheese, fresh toppings...'. These are general statements, not a patty ingredient list. Secondary: The Daily Meal reports the founder's patty seasoning is salt, black pepper and garlic powder plus a secret ingredient."
+      },
+      "turkey": {
+        "status": "unknown",
+        "product": "",
+        "kind": "secondary",
+        "url": "https://www.doordash.com/business/smashburger-13050922/menu",
+        "quote": "Classic Smash® Turkey Burger",
+        "menu_url": "https://smashburger.com/menu/smashburgers",
+        "note": "The official SMASHBURGERS list (Create Your Own, New York Pastrami Smash, Classic Smash, Bacon Stack Smash, Avocado Bacon Ranch Stack, Colorado Smash, BBQ Bacon Smash, Truffle Mushroom Smash, Black Bean Smash, Pickle Stack Smash, All-American Smash, Deluxe Smash) has no turkey item, but the Create Your Own protein options are JS-rendered and could not be read. A DoorDash menu (secondary, location unknown) lists turkey burgers. So unknown; may vary by location."
+      },
+      "plant": {
+        "status": "offered",
+        "product": "Black Bean Smash (black bean patty; can be substituted on any burger)",
+        "kind": "official",
+        "url": "https://smashburger.com/veggie-burgers",
+        "quote": "Our veggie burger patty is made with black beans",
+        "menu_url": "https://smashburger.com/menu/smashburgers",
+        "note": "Black bean patty, not Impossible/Beyond. smashburger.com/veggie-burgers: 'Contains egg and cheese'. smashburger.com/black-bean-burger: 'Southwest seasoning'; 'the black bean burger is not vegan out of the box ... the standard bun contains butter'. smashburger.com/our-food: 'Substitute Black Bean patty on any burger build.'"
+      }
+    },
+    "drinks": {
+      "Coke": {"status": "offered", "kind": "secondary", "url": "https://secretmenus.com/smashburger", "quote": "Coke® Bottle"},
+      "Pepsi": {"status": "unknown", "kind": "", "url": "", "quote": ""},
+      "Sprite": {"status": "offered", "kind": "secondary", "url": "https://secretmenus.com/smashburger", "quote": "Sprite® Bottle"},
+      "7-Up": {"status": "unknown", "kind": "", "url": "", "quote": ""},
+      "Mountain Dew": {"status": "unknown", "kind": "", "url": "", "quote": ""},
+      "fruit punch": {"status": "unknown", "kind": "", "url": "", "quote": ""},
+      "sweet tea": {"status": "unknown", "kind": "", "url": "", "quote": ""},
+      "lemonade": {"status": "unknown", "kind": "", "url": "", "quote": ""},
+      "Hi-C": {"status": "unknown", "kind": "", "url": "", "quote": ""},
+      "Coca-Cola Freestyle": {"status": "unknown", "kind": "", "url": "", "quote": ""},
+      "_menu_url": "https://smashburger.com/menu/beverages",
+      "_note": "The official beverages page lists only FOUNTAIN DRINK, CRAFT REFRESHERS, BOTTLED SODA and kids' apple juice/milks. Fountain and bottle brands and flavors are JS-rendered and could not be read. Official smashburger.com/our-food mentions 'Diet Coca-Cola® products' (a Coca-Cola fountain partner). Secondary secretmenus.com lists 'Coca-Cola® fountain products', Coke/Diet Coke/Sprite bottles and 'Iced Teas'. Freestyle machines are confirmed only for Smashburger UK (smashburger.co.uk, a separate non-US operation); nothing found for US stores. The nutrition widget (smashburger.widget.eagle.bigzpoon.com, off-domain) needs a location picker and showed 'No Locations Found'."
+    },
+    "mac": {
+      "status": "no",
+      "product": "",
+      "kind": "official",
+      "url": "",
+      "quote": "",
+      "menu_url": "https://smashburger.com/menu/sides",
+      "note": "Official SIDES list: Loaded Sides, Smashfries, Smash Tots, French Fries, Tots, Sweet Potato Waffle Fries, Scorchin' Hot Fries, Scorchin' Hot Tots, Crispy Brussels Sprouts, Cup of Homestyle Chili, Cup of Cheddar Cheese Sauce. No mac & cheese (Smashburger UK sells 'Mac & Cheese Bites', but that is not the US menu)."
+    },
+    "fries": [
+      {"name": "SMASHFRIES®", "cut": "unknown", "seasoning": "spiced", "topping": "none", "kind": "official", "url": "https://smashburger.com/menu/sides/smashfries", "quote": "Crispy french fries tossed in rosemary, garlic, olive oil"},
+      {"name": "French Fries", "cut": "unknown", "seasoning": "unknown", "topping": "none", "kind": "official", "url": "https://smashburger.com/menu/sides/french-fries", "quote": "Crispy french fries."},
+      {"name": "Sweet Potato Waffle Fries", "cut": "waffle", "seasoning": "unknown", "topping": "none", "kind": "official", "url": "https://smashburger.com/menu/sides", "quote": "SWEET POTATO WAFFLE FRIES"},
+      {"name": "Scorchin' Hot Fries", "cut": "unknown", "seasoning": "spiced", "topping": "none", "kind": "official", "url": "https://smashburger.com/menu/sides", "quote": "SCORCHIN' HOT FRIES"}
+    ],
+    "notes": "'Loaded Sides' lets you load any regular side with a topping combination ('Upgrade any regular-size side and make it loaded with your choice of topping combination'); the topping options did not render, but chili and cheddar cheese sauce are sold as side cups. Scorchin' Hot Fries are marked spiced from the name only; their description was not read. Pages that failed (JS-only): fountain drink, craft refreshers, bottled soda, Create Your Own options."
+  },
+  {
+    "chain": "KFC",
+    "still_in_business": true,
+    "business_note": "Major US chain; kfc.com menu live; allergen guide updated 6/30/26.",
+    "burger": {
+      "beef": {
+        "status": "unknown",
+        "seasoned": "unknown",
+        "product": "",
+        "kind": "secondary",
+        "url": "",
+        "quote": "",
+        "menu_url": "https://assets.ctfassets.net/9tka4b3550oc/53KtBUt6fYbgzA6ckccgzE/e785941add4f9ef039b864a738ed7b06/KFC_Allergen_Info_Printable_Version_2026.pdf",
+        "note": "KFC's 2026 US allergen guide (hosted on KFC's Contentful CDN, not kfc.com, so 'secondary' under the domain rule) lists only chicken sandwiches (Classic and Spicy Chicken Sandwich, KFC Snacker, Twister, Spicy Zinger) and no burger of any kind. The kfc.com sandwiches page is JS-only and showed a country picker. Almost certainly not offered; kept unknown only because no complete on-domain list could be read."
+      },
+      "turkey": {
+        "status": "unknown",
+        "product": "",
+        "kind": "secondary",
+        "url": "",
+        "quote": "",
+        "menu_url": "https://assets.ctfassets.net/9tka4b3550oc/53KtBUt6fYbgzA6ckccgzE/e785941add4f9ef039b864a738ed7b06/KFC_Allergen_Info_Printable_Version_2026.pdf",
+        "note": "Not in the KFC allergen guide (CDN-hosted); no on-domain complete list readable. Almost certainly not offered."
+      },
+      "plant": {
+        "status": "unknown",
+        "product": "",
+        "kind": "secondary",
+        "url": "",
+        "quote": "",
+        "menu_url": "https://assets.ctfassets.net/9tka4b3550oc/53KtBUt6fYbgzA6ckccgzE/e785941add4f9ef039b864a738ed7b06/KFC_Allergen_Info_Printable_Version_2026.pdf",
+        "note": "No plant-based patty in the KFC allergen guide (CDN-hosted); no on-domain complete list readable."
+      }
+    },
+    "drinks": {
+      "Coke": {"status": "unknown", "kind": "", "url": "", "quote": ""},
+      "Pepsi": {"status": "offered", "kind": "official", "url": "https://www.kfc.com/menu/drinks/pepsi", "quote": "Bring the refreshing, crisp taste of Pepsi®"},
+      "Sprite": {"status": "unknown", "kind": "", "url": "", "quote": ""},
+      "7-Up": {"status": "offered", "kind": "secondary", "url": "https://assets.ctfassets.net/9tka4b3550oc/53KtBUt6fYbgzA6ckccgzE/e785941add4f9ef039b864a738ed7b06/KFC_Allergen_Info_Printable_Version_2026.pdf", "quote": "7UP®"},
+      "Mountain Dew": {"status": "offered", "kind": "official", "url": "https://www.kfc.com/menu/drinks/mountain-dew", "quote": "Add the refreshing and exhilarating taste of Mountain Dew®"},
+      "fruit punch": {"status": "offered", "kind": "secondary", "url": "https://assets.ctfassets.net/9tka4b3550oc/53KtBUt6fYbgzA6ckccgzE/e785941add4f9ef039b864a738ed7b06/KFC_Allergen_Info_Printable_Version_2026.pdf", "quote": "Tropicana® Fruit Punch"},
+      "sweet tea": {"status": "offered", "kind": "secondary", "url": "https://assets.ctfassets.net/9tka4b3550oc/53KtBUt6fYbgzA6ckccgzE/e785941add4f9ef039b864a738ed7b06/KFC_Allergen_Info_Printable_Version_2026.pdf", "quote": "Lipton® Brisk® Sweet Iced Tea"},
+      "lemonade": {"status": "offered", "kind": "official", "url": "https://www.kfc.com/menu/drinks/lemonade", "quote": "KFC Signature Lemonade... Enjoy our Classic Lemonade"},
+      "Hi-C": {"status": "unknown", "kind": "", "url": "", "quote": ""},
+      "Coca-Cola Freestyle": {"status": "unknown", "kind": "", "url": "", "quote": ""},
+      "_menu_url": "",
+      "_note": "kfc.com/menu/drinks is JS-only and listed no items, so there is no complete on-domain drink list. KFC is a PepsiCo fountain chain: the kfc.com footer names 'Pepsi, Pepsi Globe, Mtn Dew, Mtn Dew Sweet Lightning, Starry are registered trademarks of PepsiCo, Inc.', and kfc.com/menu/drinks/starry sells Starry (lemon-lime). The 2026 allergen guide (KFC's CDN, updated 6/30/26) beverage list includes 7UP, Tropicana Fruit Punch, Lipton Brisk Sweet Iced Tea, Southern Iced Tea (Gallon) and kids' Capri Sun 100% Juice Fruit Punch, and has no Coca-Cola, Sprite or Hi-C. Coke, Sprite, Hi-C and Freestyle are left unknown only because the on-domain list could not be read; they are almost certainly not offered. kfc.com footer: 'Prices, participation, and product availability may vary.'"
+    },
+    "mac": {
+      "status": "yes",
+      "product": "Mac & Cheese (also Mac & Cheese Bowl)",
+      "kind": "official",
+      "url": "https://www.kfc.com/menu/sides-sweets-sauces/mac-and-cheese",
+      "quote": "Enjoy our macaroni and cheese with elbow macaroni in a rich creamy cheddar cheese sauce.",
+      "menu_url": "",
+      "note": "Also 'Mac & Cheese Bowl Combo' at https://www.kfc.com/menu/combos/mac-and-cheese-bowl-combo."
+    },
+    "fries": [
+      {"name": "Secret Recipe Fries", "cut": "unknown", "seasoning": "spiced", "topping": "none", "kind": "official", "url": "https://www.kfc.com/menu/sides-sweets-sauces/secret-recipe-fries", "quote": "Our seasoned fries with a secret blend of herbs and spices."}
+    ],
+    "notes": "kfc.com category pages (/menu/drinks, /menu/sides-sweets-sauces, /menu/sandwiches) and /food-allergies-and-sensitivities are JS-only; individual product pages did load. The allergen PDF is KFC's own document but sits on assets.ctfassets.net, not kfc.com; it was used only for 'offered' (marked secondary), never for not_offered. It also lists 'Saucy Fries' as a limited-time item."
+  }
+]

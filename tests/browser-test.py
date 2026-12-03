@@ -1,5 +1,5 @@
 """Headless-Chrome end-to-end test. Usage: python3 tests/browser-test.py   (serves the repo on localhost itself)"""
-import http.server, threading, os, sys, json, functools
+import http.server, threading, os, sys, json, functools, subprocess
 from playwright.sync_api import sync_playwright
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 class H(http.server.SimpleHTTPRequestHandler):
@@ -8,6 +8,8 @@ class H(http.server.SimpleHTTPRequestHandler):
 srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(H, directory=ROOT))
 threading.Thread(target=srv.serve_forever, daemon=True).start()
 URL = f'http://127.0.0.1:{srv.server_port}/index.html'
+EXPECTED_ITEMS = int(subprocess.check_output(['node', '--input-type=module', '-e',
+    "const m = await import('./seed-data.js'); console.log(m.ITEMS.length + m.REAL_ITEMS.length)"], cwd=ROOT))
 ok = True
 def check(name, cond, extra=''):
     global ok; ok &= bool(cond); print(('PASS ' if cond else 'FAIL ') + name, extra)
@@ -46,7 +48,7 @@ with sync_playwright() as p:
     pg.click('button[data-cat="burger"]')
     check('after reload: burger preference persisted', pg.input_value('select[data-dim="sauce"]') == 'ketchup only')
     counts = pg.evaluate('window.__justFries.call("counts")'); 
-    check('no duplicate items after reload', counts.get('MenuItem') == 25, counts)
+    check('no duplicate items after reload', counts.get('MenuItem') == EXPECTED_ITEMS, counts)
     # new page in same context (like a new tab / closed and reopened tab)
     pg2 = ctx.new_page(); pg2.goto(URL); pg2.wait_for_selector('body[data-ready="1"]', timeout=60000); pg2.click('button[data-ds="demo"]'); pg2.wait_for_timeout(300)
     check('second tab falls back to in-memory (works, but says it is not saved)', pg2.evaluate('window.__justFries.info.storage') == 'memory' and 'NOT be saved' in pg2.inner_text('#storage'))

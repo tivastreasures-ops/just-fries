@@ -1,0 +1,124 @@
+[
+ {
+  "chain": "White Castle",
+  "still_in_business": true,
+  "business_note": "Official site active with 2026 promotions (whitecastle.com/menu shows '© 2026 White Castle System, Inc.').",
+  "burger": {
+   "beef": {"status":"offered","seasoned":"yes","product":"The Original Slider (beef patty)","kind":"official","url":"https://www.whitecastle.com/pdfs/nutrition/white-castle-ingredient-list.pdf","quote":"BEEF Beef Patty 100% USDA Beef. Seasoned with salt and pepper. Cooked on grill with onions and hamburger buns that contain wheat.","menu_url":"","note":"Ingredient List effective June 2025. Same wording in the Dec 2024 list."},
+   "turkey": {"status":"unknown","product":"","kind":"","url":"","quote":"","menu_url":"","note":"No turkey patty seen in any official page read, but the full June 2025 nutrition PDF could not be extracted completely, so not_offered cannot be claimed."},
+   "plant": {"status":"offered","product":"Impossible Slider (w/ Smoked Cheddar or Jalapeno Cheese)","kind":"official","url":"https://www.whitecastle.com/dA/4878e0f7ab/White-Castle-Nutrition-Info.pdf","quote":"Impossible Slider w/Smoked Cheddar Cheese 90 230 ...","menu_url":"","note":"Nutrition Information effective June 2025. Ingredient list also gives the Impossible Burger patty ingredients."}
+  },
+  "drinks": {
+   "Coke": {"status":"offered","kind":"official","url":"https://www.whitecastle.com/pdfs/nutrition/white-castle-ingredient-list.pdf","quote":"Dirty Drink Made With Coca-Cola® Freestyle Coca-Cola (Carbonated Water, High Fructose Corn Syrup, Caramel Color...)"},
+   "Pepsi": {"status":"unknown","kind":"","url":"","quote":""},
+   "Sprite": {"status":"offered","kind":"official","url":"https://whitecastle.com/menu","quote":"SLOPPY JOE IS BACK! MAKE IT A COMBO FOR $5 ... Sprite® is a registered trademark of The Coca-Cola Company. © 2026 White Castle System, Inc."},
+   "7-Up": {"status":"unknown","kind":"","url":"","quote":""},
+   "Mountain Dew": {"status":"unknown","kind":"","url":"","quote":""},
+   "fruit punch": {"status":"offered","kind":"official","url":"https://whitecastle.com/pdfs/nutrition/website-nutrition.pdf","quote":"SOFT DRINKS (NON-FREESTYLE)** Coca-Cola® Classic Sprite® Diet Coke® Caffeine-Free Diet Coke® Hi-C® Orange Lavaburst Hi-C® Flashing Fruit Punch ..."},
+   "sweet tea": {"status":"offered","kind":"official","url":"https://whitecastle.com/pdfs/nutrition/website-nutrition.pdf","quote":"Iced Tea - Southern Sweet"},
+   "lemonade": {"status":"offered","kind":"official","url":"https://whitecastle.com/pdfs/nutrition/website-nutrition.pdf","quote":"Minute Maid® Lemonade"},
+   "Hi-C": {"status":"offered","kind":"official","url":"https://whitecastle.com/about-us/press-releases/white-castle-celebrates-100-years-in-st-louis-with-local-love","quote":"half Coca-Cola Classic, half Hi-C Orange. Now, starting June 30, the \"St. Louis Castle Mix\" becomes an official selection on Coca-Cola Freestyle machines"},
+   "Coca-Cola Freestyle": {"status":"offered","kind":"official","url":"https://whitecastle.com/about-us/press-releases/white-castle-celebrates-100-years-in-st-louis-with-local-love","quote":"the \"St. Louis Castle Mix\" becomes an official selection on Coca-Cola Freestyle machines — but only at St. Louis-area Castles."},
+   "_menu_url": "",
+   "_note": "No complete CURRENT official fountain list could be read: the June 2025 nutrition PDF is letter-spaced text and extraction only returned ICEE/Dirty Drinks/smoothie rows; direct download blocked by proxy and WebFetch blocked by robots. Fruit punch, sweet tea and lemonade evidence comes from White Castle's own Feb 2021 nutrition PDF (official but dated); that PDF heads the list 'SOFT DRINKS (NON-FREESTYLE)', implying some Castles have Freestyle and some do not. The June 2025 ingredient list's 'Freestyle Coca-Cola' / 'Freestyle Fanta Orange' wording also points to Freestyle machines. Pepsi, 7-Up, Mountain Dew left unknown (Coca-Cola brands seen throughout, but no current full list read). Secondary (DoorDash/Grubhub) listings show 'COCA-COLA Freestyle® Drinks' and Peace Tea sweet tea. Drinks vary by Castle/region."
+  },
+  "mac": {"status":"unknown","product":"Mac & Cheese Nibblers (limited time offering)","kind":"official","url":"https://whitecastle.com/pdfs/nutrition/White-Castle-Ingredient-List.pdf","quote":"Mac & Cheese Nibblers (limited time offering) Macaroni [Water, Enriched Semolina ...], Water, Pasteurized Process Cheddar Cheese ...","menu_url":"","note":"Appears in the Dec 2024 ingredient list as a limited-time item; not confirmed in the June 2025 list or current menu. Treat as not reliably available."},
+  "fries": [
+   {"name":"French Fries","cut":"crinkle","seasoning":"unknown","topping":"none","kind":"secondary","url":"https://www.doordash.com/business/white-castle-12264/menu","quote":"FRENCH FRIES WITH CHEESE ... Classic crinkle cut fries, topped with melty cheese."},
+   {"name":"Cheese Fries","cut":"crinkle","seasoning":"unknown","topping":"cheese","kind":"official","url":"https://whitecastle.com/pdfs/nutrition/white-castle-nutrition-info.pdf","quote":"Cheese Fries 199 400 240 27 ..."}
+  ],
+  "notes": "Cut 'crinkle' is from a DoorDash listing (secondary); White Castle's own pages read do not state the cut. Official nutrition PDF also lists Loaded Fries (bacon, cheese, ranch) and regional fry variants (NY/NJ, Scottsdale/Orlando). Failed: WebFetch of the June 2025 nutrition PDF (robots_disallowed); curl download blocked by proxy (403)."
+ },
+ {
+  "chain": "Steak 'n Shake",
+  "still_in_business": true,
+  "business_note": "Official national menu PDFs dated May/June 2026 and live online ordering pages on order.steaknshake.com.",
+  "burger": {
+   "beef": {"status":"offered","seasoned":"unknown","product":"Steakburger (Original Double 'N Cheese etc.)","kind":"official","url":"https://order.steaknshake.com/menu/steaknshake581","quote":"Two 100% Grass-Fed & Grass-Finished Steakburgers topped with American cheese ...","menu_url":"https://www.steaknshake.com/wp-content/uploads/2026/06/SNS_National_June2026_No_Price.pdf","note":"No current official ingredient statement for the patty found. Garlic Steakburgers get 'a sprinkle of garlic salt' (order page), but that is a topping on one burger, not the standard patty. Secondary: an Aug 2014 SnS ingredient list mirror says 'Steakburger 100% pure beef patty' and separately lists a 'Fry 'n Steakburger Seasoning'; GoDairyFree (2026) lists 'Savory Seasoning (for Steakburgers)'. Not enough to say yes or no."},
+   "turkey": {"status":"not_offered","product":"","kind":"official","url":"","quote":"","menu_url":"https://www.steaknshake.com/wp-content/uploads/2026/06/SNS_National_June2026_No_Price.pdf","note":"Full national printed menu (June 2026) read: Steakburger combos, specialties, chili, sides, kids, shakes, beverages. No turkey burger. (A 'Turkey Club' sandwich existed in a 2014 list; not on the current menu.)"},
+   "plant": {"status":"not_offered","product":"","kind":"official","url":"","quote":"","menu_url":"https://www.steaknshake.com/wp-content/uploads/2026/06/SNS_National_June2026_No_Price.pdf","note":"Full national printed menu (June 2026) read; no plant-based or veggie patty. Grilled cheese is the only meatless sandwich."}
+  },
+  "drinks": {
+   "Coke": {"status":"offered","kind":"official","url":"https://order.steaknshake.com/menu/steaknshake316","quote":"Coca-Cola 80-250 Cal"},
+   "Pepsi": {"status":"not_offered","kind":"official","url":"https://order.steaknshake.com/menu/steaknshake316","quote":""},
+   "Sprite": {"status":"offered","kind":"official","url":"https://order.steaknshake.com/menu/steaknshake316","quote":"Sprite 80-280 Cal"},
+   "7-Up": {"status":"not_offered","kind":"official","url":"https://order.steaknshake.com/menu/steaknshake316","quote":""},
+   "Mountain Dew": {"status":"not_offered","kind":"official","url":"https://order.steaknshake.com/menu/steaknshake316","quote":""},
+   "fruit punch": {"status":"offered","kind":"official","url":"https://order.steaknshake.com/menu/steaknshake316","quote":"Hi-C Fruit Punch 50-180 Cal"},
+   "sweet tea": {"status":"offered","kind":"official","url":"https://www.steaknshake.com/wp-content/uploads/2026/06/SNS_National_June2026_No_Price.pdf","quote":"ICED TEA ......Reg ............ Lg ........... (0-250 cal) Unsweetened or Sweet"},
+   "lemonade": {"status":"offered","kind":"official","url":"https://order.steaknshake.com/menu/steaknshake316","quote":"Minute Maid Lemonade 90-330 Cal"},
+   "Hi-C": {"status":"offered","kind":"official","url":"https://order.steaknshake.com/menu/steaknshake316","quote":"Hi-C Fruit Punch 50-180 Cal"},
+   "Coca-Cola Freestyle": {"status":"unknown","kind":"","url":"","quote":""},
+   "_menu_url": "https://order.steaknshake.com/menu/steaknshake316",
+   "_note": "Beverages section of the official online-ordering menu (Orlando E Colonial Dr) read in full: Cane Sugar Coke, Cane Sugar Sprite, Coca-Cola, Sprite, Diet Coke, Dr Pepper, Coke Zero, Barq's Root Beer, Fanta Orange, Minute Maid Lemonade, Hi-C Fruit Punch, Iced Tea, Sweet Iced Tea, Dasani, Red Bull (+ spritz flavors), milks. Lexington KY and Rockwall TX order pages show the same soft-drink list. The national printed menu lists only 'soft drinks' generically and says 'MINUTE MAID and HI-C are registered trademarks of The Coca Cola Company'. Not_offered for Pepsi/7-Up/Mountain Dew is based on these location menus; drinks can vary by location. Nothing found either way about Freestyle machines."
+  },
+  "mac": {"status":"no","product":"","kind":"official","url":"https://order.steaknshake.com/menu/steaknshake316","quote":"Chili Mac $5.99 • 470 Cal Spaghetti topped with chili beef and our special chili sauce.","menu_url":"https://www.steaknshake.com/wp-content/uploads/2026/06/SNS_National_June2026_No_Price.pdf","note":"Full national menu has no mac & cheese. CAUTION for the app: the menu lists 'chili mac', which is spaghetti with chili (per the official order page), not macaroni and cheese."},
+  "fries": [
+   {"name":"Beef Tallow Fries","cut":"unknown","seasoning":"unknown","topping":"none","kind":"official","url":"https://order.steaknshake.com/menu/steaknshake316","quote":"Our 100% Beef Tallow Fries™ available in small, medium or large."},
+   {"name":"Cheese Fries","cut":"unknown","seasoning":"unknown","topping":"cheese","kind":"official","url":"https://order.steaknshake.com/menu/steaknshake316","quote":"Our 100% Beef Tallow Fries™ topped with our signature cheese sauce."},
+   {"name":"Chili Cheese Fries","cut":"unknown","seasoning":"unknown","topping":"chili","kind":"official","url":"https://order.steaknshake.com/menu/steaknshake316","quote":"Our 100% Beef Tallow Fries™ topped with our signature cheese sauce and..."}
+  ],
+  "notes": "Fries are fried in beef tallow (official menu: 'COOKING OIL GRASS-FED BEEF TALLOW WAGYU BEEF TALLOW') - relevant for vegetarians/alpha-gal. Chili Cheese Fries have both chili and cheese; topping set to chili. Official nutrition widget (app.everybite.com, Steak 'n Shake's linked provider) did not expose ingredient text when fetched."
+ },
+ {
+  "chain": "The Habit Burger Grill",
+  "still_in_business": true,
+  "business_note": "Official site and online ordering active; nutrition page says 'current as of June 2026'.",
+  "burger": {
+   "beef": {"status":"offered","seasoned":"unknown","product":"Charburger","kind":"official","url":"https://www.habitburger.com/menu/drinks","quote":"Charburgers 100% Fresh ground beef chargrilled over an open flame.","menu_url":"https://www.habitburger.com/nutritional-information/","note":"No official statement found on whether salt/pepper is added. The official nutrition page lists 'Beef Patty ... Sod(mg) 650' for a 150-cal patty, which suggests added salt, but the site never says so, so left unknown."},
+   "turkey": {"status":"not_offered","product":"","kind":"official","url":"","quote":"","menu_url":"https://www.habitburger.com/menu/drinks","note":"The habitburger.com menu page lists the full menu (Charburgers, Signature Sandwiches, Meals, Salads, CharBoxes, Kids, Sides, Drinks, Frozen Treats); no turkey burger. The full official nutrition page was also read and has no turkey item."},
+   "plant": {"status":"offered","product":"Veggie Burger","kind":"official","url":"https://www.habitburger.com/menu/signature-sandwiches/veggie-burger","quote":"Vegan veggie patty on a toasted wheat bun, green leaf lettuce, fresh tomatoes, and cucumbers, with sweet mustard dressing, and onions. (Grilled onions are not vegetarian.)","menu_url":"","note":"Veggie patty contains soy and wheat (official nutrition). An older crawl of the drinks page showed an 'Original Impossible with Cheese'; the current menu shows only the Veggie Burger."}
+  },
+  "drinks": {
+   "Coke": {"status":"not_offered","kind":"official","url":"https://www.habitburger.com/nutritional-information/","quote":""},
+   "Pepsi": {"status":"offered","kind":"official","url":"https://www.habitburger.com/nutritional-information/","quote":"Beverages ... Pepsi Cal 100"},
+   "Sprite": {"status":"not_offered","kind":"official","url":"https://www.habitburger.com/nutritional-information/","quote":""},
+   "7-Up": {"status":"not_offered","kind":"official","url":"https://www.habitburger.com/nutritional-information/","quote":"Starry (Pepsi's lemon-lime soda is listed instead)"},
+   "Mountain Dew": {"status":"not_offered","kind":"official","url":"https://www.habitburger.com/nutritional-information/","quote":""},
+   "fruit punch": {"status":"offered","kind":"official","url":"https://www.habitburger.com/nutritional-information/","quote":"Tropicana Fruit Punch Cal 110"},
+   "sweet tea": {"status":"offered","kind":"official","url":"https://www.habitburger.com/nutritional-information/","quote":"Brisk Iced Tea Raspberry Cal 45 ... Sugar(g) 12"},
+   "lemonade": {"status":"offered","kind":"official","url":"https://www.habitburger.com/nutritional-information/","quote":"Tropicana Original Lemonade"},
+   "Hi-C": {"status":"not_offered","kind":"official","url":"https://www.habitburger.com/nutritional-information/","quote":""},
+   "Coca-Cola Freestyle": {"status":"not_offered","kind":"official","url":"https://www.habitburger.com/nutritional-information/","quote":""},
+   "_menu_url": "https://www.habitburger.com/nutritional-information/",
+   "_note": "Full Beverages section of the official nutrition page read: Pepsi, Pepsi Zero, Starry, Brisk Iced Tea Raspberry, Tropicana Fruit Punch, Tropicana Lemonade low Sugar, Dr Pepper, Mug Root Beer, Black Iced Tea, Tropical Tea, Strawberry Limeade, Pepsi Zero Sugar, Tropicana Original Lemonade, Kids Milk. Pepsi house, so no Coca-Cola products or Freestyle. Sweet tea: the only sweetened iced tea is Brisk Raspberry (flavored), the brewed teas (Black, Tropical) are 0 cal/unsweetened - app may want to treat 'Southern-style sweet tea' as not offered. Online order menu also shows poppi sodas. Drinks may vary by location."
+  },
+  "mac": {"status":"no","product":"","kind":"official","url":"","quote":"","menu_url":"https://www.habitburger.com/menu/drinks","note":"Full habitburger.com menu (Sides: Crispy Chicken Bites, French Fries, Onion Rings, Sweet Potato Fries, Tempura Green Beans, combos, Side Garden Ranch) and full nutrition page read; no mac & cheese."},
+  "fries": [
+   {"name":"French Fries","cut":"unknown","seasoning":"unknown","topping":"none","kind":"official","url":"https://www.habitburger.com/menu/drinks","quote":"French Fries 440 Cal"},
+   {"name":"Sweet Potato Fries","cut":"unknown","seasoning":"unknown","topping":"none","kind":"official","url":"https://www.habitburger.com/menu/drinks","quote":"Sweet Potato Fries 374 Cal"}
+  ],
+  "notes": "French fries detail page had no description text. Order site says 'our crispy golden fries & onion rings are made with 100% trans fat free oil.' Limited-time Garlic Parmesan Fries appear on some order pages as 'Temporarily Unavailable'."
+ },
+ {
+  "chain": "Fatburger",
+  "still_in_business": true,
+  "business_note": "Still operating and opening locations. Former parent FAT Brands filed Chapter 11 on Jan 26, 2026; Fatburger was sold (June 2026) to a lender group now called OHG Brands. Sources: SEC 8-K https://www.sec.gov/Archives/edgar/data/1705012/000149315226029245/form8-k.htm ; OHG press release Oct 13, 2026 (GlobeNewswire) announcing a new Eagle Pass, TX Fatburger; official allergen sheet dated June 2026.",
+  "burger": {
+   "beef": {"status":"offered","seasoned":"unknown","product":"Fatburger (Original/Kingburger etc.)","kind":"official","url":"https://fatburger.com/Menu","quote":"A single fat patty made up of ⅓ lb. 100% pure lean beef, fresh ground and grilled to perfection.","menu_url":"https://fatburger.com/wp-content/uploads/sites/6/2026/06/1237FBC-Fatburger-2026-Allergens.pdf","note":"Official menu says nothing about seasoning. Official 2026 allergen sheet lists 'Fatburger: Soybean Oil, Flavoring, Spices, Coloring' but that is for the whole sandwich (bun, condiments), not the patty. Secondary only: a paid 2019 article about a Beijing franchise says 'Fatburger seasons their patties with just salt and pepper'; a blogger says 'The meat is seasoned with a heavy hand on the pepper'. Not official, so unknown."},
+   "turkey": {"status":"offered","product":"Turkeyburger","kind":"official","url":"https://fatburger.com/Menu","quote":"A sensationally seasoned turkey patty is grilled to perfection and built-to-order with your choice of toppings and add-ons. Served on a toasted whole wheat bun.","menu_url":"","note":""},
+   "plant": {"status":"offered","product":"Impossible Burger","kind":"official","url":"https://fatburger.com/Menu","quote":"A delicious burger made entirely from plants for people who love meat. ... Fatburger is not a certified vegan restaurant.","menu_url":"","note":"Allergen sheet (June 2026) also lists a 'Veggieburger' (vegetarian)."}
+  },
+  "drinks": {
+   "Coke": {"status":"not_offered","kind":"official","url":"https://fatburger.com/Menu","quote":""},
+   "Pepsi": {"status":"offered","kind":"official","url":"https://fatburger.com/Menu","quote":"Proudly serving Pepsi products."},
+   "Sprite": {"status":"not_offered","kind":"official","url":"https://fatburger.com/Menu","quote":""},
+   "7-Up": {"status":"not_offered","kind":"official","url":"https://fatburger.com/Menu","quote":"Starry (Pepsi's lemon-lime) is listed instead"},
+   "Mountain Dew": {"status":"offered","kind":"official","url":"https://fatburger.com/Menu","quote":"Mountain Dew"},
+   "fruit punch": {"status":"not_offered","kind":"official","url":"https://fatburger.com/Menu","quote":""},
+   "sweet tea": {"status":"unknown","kind":"official","url":"https://fatburger.com/Menu","quote":"Iced Tea"},
+   "lemonade": {"status":"offered","kind":"official","url":"https://fatburger.com/Menu","quote":"Lemonade"},
+   "Hi-C": {"status":"not_offered","kind":"official","url":"https://fatburger.com/Menu","quote":""},
+   "Coca-Cola Freestyle": {"status":"not_offered","kind":"official","url":"https://fatburger.com/Menu","quote":"Proudly serving Pepsi products."},
+   "_menu_url": "https://fatburger.com/Menu",
+   "_note": "Drinks section of fatburger.com/Menu read: Pepsi, Diet Pepsi, Starry, Mug Root Beer, Mountain Dew, Dr Pepper, Lemonade, Iced Tea; 'Proudly serving Pepsi products.' Iced Tea is not described as sweetened or unsweetened, so sweet tea left unknown. Some location order pages list drinks only as 'Medium Drink'/'Large Drink'; drinks may vary by location."
+  },
+  "mac": {"status":"no","product":"","kind":"official","url":"","quote":"","menu_url":"https://fatburger.com/Menu","note":"Full fatburger.com menu read (burgers, classic sandwiches, sides: Skinny Fries, Fat Fries, Sweet Potato Fries, Onion Rings, Chili Cheese Fries, Chili Cheese Dog, shakes, drinks); no mac & cheese. Co-branded Fatburger & Buffalo's Express locations add wings."},
+  "fries": [
+   {"name":"Skinny Fries","cut":"shoestring","seasoning":"unknown","topping":"none","kind":"official","url":"https://fatburger.com/Menu","quote":"Thin sliced and deep fried to golden perfection, these shoestring fries are the perfect addition to any meal."},
+   {"name":"Fat Fries","cut":"thick","seasoning":"unknown","topping":"none","kind":"official","url":"https://fatburger.com/Menu","quote":"Thick sliced and deep fried to golden perfection, these steak fries complement any Fat meal."},
+   {"name":"Chili Cheese Fries","cut":"unknown","seasoning":"unknown","topping":"chili","kind":"official","url":"https://fatburger.com/","quote":"A bed of skinny or fat fries is smothered in our classic homemade chili, sprinkled with shredded cheese."}
+  ],
+  "notes": "Allergen sheet lists Skinny Fries 'Soybean Oil, Starch' and Fat Fries 'Soybean Oil' (no salt mentioned, but sheet is allergen-focused, so seasoning left unknown). Sweet Potato Fries are 'Crinkle cut'. Chili Cheese Fries have chili and cheese; topping set to chili."
+ }
+]

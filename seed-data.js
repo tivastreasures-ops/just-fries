@@ -1,12 +1,14 @@
 // ITEMS below is FICTIONAL demo data (dataset 'demo'). REAL_ITEMS further down is information the restaurants
 // themselves published (dataset 'real'), with the source link and the date we read it.
-export const SEED_VERSION = 2;
+import { REAL_MENU_ITEMS } from './seed-real-menus.js';
+export const SEED_VERSION = 4;
 
 // Which questions each food category asks.
 export const CATEGORIES = {
   fries:  { label: 'Fries',  dims: ['cut', 'texture', 'seasoning', 'topping'] },
-  burger: { label: 'Burgers', dims: ['cheese', 'sauce', 'bun'] },
-  drink:  { label: 'Drinks', dims: ['ice', 'fizz'] },
+  burger: { label: 'Burgers', dims: ['patty', 'cheese', 'sauce', 'bun'] },
+  drink:  { label: 'Drinks', dims: ['drink', 'ice', 'fizz'] },
+  mac:    { label: 'Mac & cheese', dims: ['mac'] },
 };
 
 export const DIMENSIONS = {
@@ -14,11 +16,14 @@ export const DIMENSIONS = {
   texture:   { label: 'Texture',    values: ['crispy', 'soft'] },
   seasoning: { label: 'Seasoning',  values: ['none', 'salt only', 'spiced'] },
   topping:   { label: 'Topping',    values: ['none', 'cheese', 'chili'] },
+  patty:     { label: 'Patty',      values: ['seasoned beef', 'unseasoned beef', 'turkey', 'plant-based (Beyond or other vegan)'] },
   cheese:    { label: 'Cheese',     values: ['none', 'american'] },
   sauce:     { label: 'Sauce',      values: ['ketchup only', 'special sauce', 'mustard'] },
   bun:       { label: 'Bun',        values: ['plain', 'sesame'] },
+  drink:     { label: 'Drink',      values: ['Coke', 'Pepsi', 'Sprite', '7-Up', 'Mountain Dew', 'fruit punch', 'sweet tea', 'lemonade', 'Hi-C', 'Coca-Cola Freestyle'] },
   ice:       { label: 'Ice',        values: ['none', 'light', 'regular'] },
   fizz:      { label: 'Fizz',       values: ['still', 'sparkling'] },
+  mac:       { label: 'Has mac & cheese', values: ['yes', 'no'] },
 };
 
 // Evidence kinds shown in the "why?" panel. Every kind here is a fictional demo fixture.
@@ -30,6 +35,12 @@ export const EVIDENCE_KINDS = {
 };
 
 // claims: only the dimensions we "know". A missing dimension is UNKNOWN, never assumed.
+//   A claim can be a list ("this place offers any of these"), e.g. a fountain lineup or the patties a chain sells.
+// openList: true = the claim list is what we confirmed, not the whole menu, so anything not listed stays UNKNOWN
+//   (without it, a value outside the list is a MISMATCH, which is right for a single dish).
+// notOffered: { dim: [values] } = the place's own full menu shows these are not sold. Allowed only when the
+//   evidence is a menu listing ('official' or demo 'menu') and evidence.menuUrl names that menu (real data).
+//   A third-party or diner report can never make something "not offered"; it stays unknown.
 // evidence: omit for "no evidence on file". fryer: dedicated | shared | (omit = unknown)
 export const ITEMS = [
   // ---- fries
@@ -62,38 +73,75 @@ export const ITEMS = [
     evidence: { kind: 'menu', checked: '2026-11-13', note: 'Demo menu lists unsalted option' }, fryer: 'shared' },
   // ---- burgers
   { id: 'b01', cat: 'burger', name: 'Ketchup-Only Cheeseburger', place: 'Ketchup & Co.',
-    claims: { cheese: 'american', sauce: 'ketchup only', bun: 'sesame' },
+    claims: { patty: 'seasoned beef', cheese: 'american', sauce: 'ketchup only', bun: 'sesame' },
     evidence: { kind: 'menu', checked: '2026-11-10', note: 'Demo menu' }, fryer: 'dedicated' },
   { id: 'b02', cat: 'burger', name: 'Plain Hamburger', place: 'Plain Jane Diner',
     claims: { cheese: 'none', sauce: 'ketchup only', bun: 'plain' },
     evidence: { kind: 'menu', checked: '2026-11-12', note: 'Demo menu' } },
   { id: 'b03', cat: 'burger', name: 'Special Sauce Stack', place: 'Checkerboard Grill',
-    claims: { cheese: 'american', sauce: 'special sauce', bun: 'sesame' },
+    claims: { patty: 'seasoned beef', cheese: 'american', sauce: 'special sauce', bun: 'sesame' },
     evidence: { kind: 'menu', checked: '2026-11-14', note: 'Demo menu' } },
   { id: 'b04', cat: 'burger', name: 'Mustard Melt', place: 'Sunny Side Counter',
-    claims: { cheese: 'american', sauce: 'mustard', bun: 'plain' },
+    claims: { patty: 'turkey', cheese: 'american', sauce: 'mustard', bun: 'plain' },
     evidence: { kind: 'report', checked: '2026-11-07', note: 'Diner report' } },
   { id: 'b05', cat: 'burger', name: 'Mystery Slider', place: 'Sunny Side Counter',
     claims: { bun: 'plain' } },
+  { id: 'b06', cat: 'burger', name: 'Garden Gate Plant Burger', place: 'Sunny Side Counter',
+    claims: { patty: 'plant-based (Beyond or other vegan)', cheese: 'none', sauce: 'ketchup only', bun: 'plain' },
+    evidence: { kind: 'menu', checked: '2026-12-03', note: 'Demo menu lists a plant-based patty' } },
+  { id: 'b08', cat: 'burger', name: 'Burger patties', place: 'Checkerboard Grill',
+    claims: { patty: ['seasoned beef'] }, notOffered: { patty: ['turkey', 'plant-based (Beyond or other vegan)'] }, openList: true,
+    evidence: { kind: 'menu', checked: '2026-12-03', note: 'Demo menu lists beef burgers only' } },
+  { id: 'b07', cat: 'burger', name: 'Plain Jane Turkey Burger', place: 'Plain Jane Diner',
+    claims: { patty: 'turkey', cheese: 'none', bun: 'plain' },
+    evidence: { kind: 'report', checked: '2026-12-03', note: 'Diner report; sauce not stated' } },
   // ---- drinks
   { id: 'd01', cat: 'drink', name: 'Cola, No Ice', place: 'Plain Jane Diner',
-    claims: { ice: 'none', fizz: 'sparkling' },
+    claims: { drink: 'Coke', ice: 'none', fizz: 'sparkling' },
     evidence: { kind: 'menu', checked: '2026-11-12', note: 'Demo menu: "no ice on request"' } },
   { id: 'd02', cat: 'drink', name: 'Lemonade, Regular Ice', place: 'Checkerboard Grill',
-    claims: { ice: 'regular', fizz: 'still' },
+    claims: { drink: 'lemonade', ice: 'regular', fizz: 'still' },
     evidence: { kind: 'menu', checked: '2026-11-14', note: 'Demo menu' } },
   { id: 'd03', cat: 'drink', name: 'Mystery Soda', place: 'Ketchup & Co.',
     claims: { fizz: 'sparkling' },
     evidence: { kind: 'report', checked: '2026-11-06', note: 'Ice level not stated' } },
   { id: 'd04', cat: 'drink', name: 'Light-Ice Iced Tea', place: 'Sunny Side Counter',
-    claims: { ice: 'light', fizz: 'still' } },
+    claims: { drink: 'sweet tea', ice: 'light', fizz: 'still' } },
+  { id: 'd05', cat: 'drink', name: 'Freestyle Machine Pour', place: 'Checkerboard Grill',
+    claims: { drink: 'Coca-Cola Freestyle', fizz: 'sparkling' },
+    evidence: { kind: 'menu', checked: '2026-12-03', note: 'Demo menu: self-serve Freestyle machine; ice is up to you' } },
+  { id: 'd06', cat: 'drink', name: 'Hi-C Fruit Punch', place: 'Ketchup & Co.',
+    claims: { drink: 'Hi-C', ice: 'regular', fizz: 'still' },
+    evidence: { kind: 'menu', checked: '2026-12-03', note: 'Demo menu' } },
+  { id: 'd07', cat: 'drink', name: 'Pepsi Fountain', place: 'Sunny Side Counter',
+    claims: { drink: 'Pepsi', fizz: 'sparkling' },
+    evidence: { kind: 'report', checked: '2026-12-03', note: 'Diner report; ice level not stated' } },
+  { id: 'd08', cat: 'drink', name: 'Sprite, No Ice', place: 'Plain Jane Diner',
+    claims: { drink: 'Sprite', ice: 'none', fizz: 'sparkling' },
+    evidence: { kind: 'menu', checked: '2026-12-03', note: 'Demo menu: "no ice on request"' } },
+  { id: 'd09', cat: 'drink', name: 'Fountain drinks', place: 'Plain Jane Diner',
+    claims: { drink: ['Coke', 'Sprite', 'lemonade'] }, notOffered: { drink: ['Pepsi', 'Mountain Dew'] }, openList: true,
+    evidence: { kind: 'menu', checked: '2026-12-03', note: 'Demo drinks menu lists Coke, Sprite and lemonade; no Pepsi products' } },
+  { id: 'd10', cat: 'drink', name: 'Fountain drinks', place: 'Sunny Side Counter',
+    claims: { drink: ['Pepsi'] }, notOffered: { drink: ['Coke'] }, openList: true,
+    evidence: { kind: 'report', checked: '2026-12-03', note: 'Diner report only, so "not offered" is ignored (needs a menu)' } },
+  // ---- mac & cheese (just yes or no for now)
+  { id: 'm01', cat: 'mac', name: 'Mac & cheese', place: 'Plain Jane Diner',
+    claims: { mac: 'yes' }, evidence: { kind: 'menu', checked: '2026-12-03', note: 'Demo menu lists mac & cheese' } },
+  { id: 'm02', cat: 'mac', name: 'Mac & cheese', place: 'Checkerboard Grill',
+    claims: { mac: 'yes' }, evidence: { kind: 'report', checked: '2026-12-03', note: 'Diner report' } },
+  { id: 'm03', cat: 'mac', name: 'Mac & cheese', place: 'Ketchup & Co.',
+    claims: { mac: 'no' }, notOffered: { mac: ['yes'] }, evidence: { kind: 'menu', checked: '2026-12-03', note: 'Not on the demo menu' } },
+  { id: 'm04', cat: 'mac', name: 'Mac & cheese', place: 'Sunny Side Counter',
+    claims: {} },
 ];
 
 // Preset profiles for the demo buttons. Users can edit every value.
 export const PRESETS = {
   fries:  { 'Just fries, I said plain': { cut: 'shoestring', texture: 'crispy', seasoning: 'none', topping: 'none' } },
-  burger: { 'Only ketchup': { sauce: 'ketchup only' } },
-  drink:  { 'No ice': { ice: 'none' } },
+  burger: { 'Only ketchup': { sauce: 'ketchup only' }, 'Unseasoned beef': { patty: 'unseasoned beef' }, 'Turkey patty': { patty: 'turkey' }, 'Beyond / vegan patty': { patty: 'plant-based (Beyond or other vegan)' } },
+  drink:  { 'No ice': { ice: 'none' }, 'Pepsi': { drink: 'Pepsi' }, 'Coca-Cola Freestyle': { drink: 'Coca-Cola Freestyle' } },
+  mac:    { 'Has mac & cheese': { mac: 'yes' } },
 };
 
 // ---- REAL data: read from each restaurant's own pages on 2026-11-21. Only what was actually published is
@@ -140,6 +188,8 @@ export const REAL_ITEMS = [
     evidence: { kind: 'official', checked: READ_ON,
       url: 'https://www.in-n-out.com/menu/food-quality',
       note: 'Official page says fresh potatoes cut in the store and cooked in 100% sunflower oil. It does not state cut shape or seasoning, so those stay unknown.' } },
+  // Burgers, drinks, mac & cheese (and some fries) for 24 chains, read 2026-12-03. See seed-real-menus.js.
+  ...REAL_MENU_ITEMS,
 ];
 
 export const PRESETS_REAL = {
@@ -147,5 +197,5 @@ export const PRESETS_REAL = {
     'Plain, no added salt': { seasoning: 'none' },
     'Waffle cut': { cut: 'waffle' },
   },
-  burger: {}, drink: {},
+  burger: {}, drink: {}, mac: {},
 };

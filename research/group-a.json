@@ -1,0 +1,520 @@
+[
+ {
+  "chain": "Five Guys",
+  "still_in_business": true,
+  "business_note": "Operating; US site and August 2026 US nutrition guide are current.",
+  "burger": {
+   "beef": {
+    "status": "offered",
+    "seasoned": "no",
+    "product": "Hamburger / Cheeseburger / Bacon Burger / Little Hamburger (100% beef patties)",
+    "kind": "official",
+    "url": "https://www.fiveguys.com/wp-content/uploads/2026/08/Five-Guys-US-Nutrition-Allergen-Guide-English-August-2026.pdf",
+    "quote": "INGREDIENT LISTING ... MEAT ... Hamburger Patty 100% Beef",
+    "menu_url": "https://www.fiveguys.com/menu/burgers",
+    "note": "Also https://www.fiveguys.com/nutritional-allergy-information: \"The beef for our burger patties is 80/20, 100 percent beef that has no additives or fillers! It is gluten free and does not include breadcrumbs, flour, soy sauce or any types of spices.\" The same FAQ says the only seasonings in restaurants are salt and Cajun seasoning, but nothing says salt is added to the patty."
+   },
+   "turkey": {
+    "status": "not_offered",
+    "product": "",
+    "kind": "official",
+    "url": "https://www.fiveguys.com/menu/burgers",
+    "quote": "Burgers page lists only Hamburger, Bacon Burger, Bacon Cheeseburger, Cheeseburger and the Little versions, all 'Fresh, 100% beef patties'",
+    "menu_url": "https://www.fiveguys.com/menu/burgers",
+    "note": "Full official burgers page read; no turkey patty. Not in the US nutrition guide either."
+   },
+   "plant": {
+    "status": "not_offered",
+    "product": "",
+    "kind": "official",
+    "url": "https://www.fiveguys.com/support-hub/faqs/",
+    "quote": "Our veggie sandwich is not a veggie burger ... Our standard veggie is a mix of peppers, onions and mushrooms with or without cheese.",
+    "menu_url": "https://www.fiveguys.com/menu/burgers",
+    "note": "Five Guys has a Veggie Sandwich (grilled vegetables on a bun) but no plant-based patty."
+   }
+  },
+  "drinks": {
+   "Coke": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.fiveguys.com/menu/drinks/",
+    "quote": "Coca-Cola\u00ae Freestyle Variants  Coca-Cola\u00ae Original Taste ... Coke Bottle 20 FL OZ"
+   },
+   "Pepsi": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://www.fiveguys.com/menu/drinks/",
+    "quote": "We proudly serve Coca-Cola and Dr Pepper products"
+   },
+   "Sprite": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.fiveguys.com/menu/drinks/",
+    "quote": "Sprite\u00ae Cherry Grape Peach ... Sprite Bottle 20 FL OZ"
+   },
+   "7-Up": {
+    "status": "unknown",
+    "kind": "official",
+    "url": "https://www.fiveguys.com/menu/drinks/",
+    "quote": "We proudly serve Coca-Cola and Dr Pepper products (Dr Pepper variants listed: Dr Pepper, Diet Dr Pepper; no 7UP)",
+    "note": "Changed to unknown: the page says Dr Pepper products are poured, and 7-Up is a Keurig Dr Pepper brand."
+   },
+   "Mountain Dew": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://www.fiveguys.com/menu/drinks/",
+    "quote": "We proudly serve Coca-Cola and Dr Pepper products"
+   },
+   "fruit punch": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.fiveguys.com/menu/drinks/",
+    "quote": "Fanta\u00ae Orange Cherry Fruit Punch Grape Lime Peach ..."
+   },
+   "sweet tea": {
+    "status": "unknown",
+    "kind": "official",
+    "url": "https://www.fiveguys.com/menu/drinks/",
+    "quote": "Our Coca-Cola Freestyle machine puts over 100+ flavors at your fingertips."
+   },
+   "lemonade": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.fiveguys.com/menu/drinks/",
+    "quote": "Simply Lemonade Bottle 11.5 FL OZ"
+   },
+   "Hi-C": {
+    "status": "unknown",
+    "kind": "official",
+    "url": "https://www.fiveguys.com/menu/drinks/",
+    "quote": "Our Coca-Cola Freestyle machine puts over 100+ flavors at your fingertips."
+   },
+   "Coca-Cola Freestyle": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.fiveguys.com/menu/drinks/",
+    "quote": "Our Coca-Cola Freestyle machine puts over 100+ flavors at your fingertips. ... *Available only at participating locations"
+   },
+   "_menu_url": "https://www.fiveguys.com/menu/drinks/",
+   "_note": "Drinks page lists Freestyle brand variants (Coca-Cola, Coke Zero, Diet Coke, Sprite, Fanta, Smart Water, Dr Pepper, Diet Dr Pepper) and bottles, but says Freestyle has 100+ flavors and 'visit your local Five Guys for a complete list of current bottled options', so sweet tea and Hi-C are left unknown. Fruit punch = Fanta Fruit Punch Freestyle flavor. Freestyle 'Available only at participating locations'."
+  },
+  "mac": {
+   "status": "no",
+   "product": "",
+   "kind": "official",
+   "url": "https://www.fiveguys.com/menu/",
+   "quote": "Our Food: Burgers, Fries, Shakes, Dogs, Sandwiches, Drinks",
+   "menu_url": "https://www.fiveguys.com/menu/",
+   "note": "Full menu (6 categories) and the August 2026 US nutrition guide have no mac & cheese."
+  },
+  "fries": [
+   {
+    "name": "Five Guys Style fries",
+    "cut": "unknown",
+    "seasoning": "salt only",
+    "topping": "none",
+    "kind": "official",
+    "url": "https://www.fiveguys.com/menu/Fries",
+    "quote": "Freshly made boardwalk-style fries cooked in 100% refined peanut oil. Lightly salted, always golden. (Guide ingredients: Potatoes, Refined Peanut Oil, Salt.)"
+   },
+   {
+    "name": "Cajun Style fries",
+    "cut": "unknown",
+    "seasoning": "spiced",
+    "topping": "none",
+    "kind": "official",
+    "url": "https://www.fiveguys.com/menu/Fries",
+    "quote": "Freshly made boardwalk-style fries cooked in 100% refined peanut oil, with a heavy dose of Cajun spice."
+   }
+  ],
+  "notes": "Fry cut is described only as 'boardwalk-style' and hand-cut from fresh potatoes, which doesn't clearly match a listed cut. Cheese sauce exists as a sauce, but there is no cheese-fries menu item."
+ },
+ {
+  "chain": "McDonald's",
+  "still_in_business": true,
+  "business_note": "Operating; US menu pages are current.",
+  "burger": {
+   "beef": {
+    "status": "offered",
+    "seasoned": "yes",
+    "product": "Hamburger, Cheeseburger, McDouble, Big Mac, Quarter Pounder, etc.",
+    "kind": "official",
+    "url": "https://www.mcdonalds.com/us/en-us/faq/what-kind-of-beef-does-mcdonald-s-use-in-your-burgers.html",
+    "quote": "Every one of our McDonald's burgers is made with 100% pure beef and cooked and prepared with salt, pepper and nothing else",
+    "menu_url": "https://www.mcdonalds.com/us/en-us/full-menu/burgers.html",
+    "note": "Also corporate.mcdonalds.com US Food Quality Fact Sheet: \"We've used 100% pure beef patties since 1955 \u2013 seasoned with a pinch of salt and pepper.\""
+   },
+   "turkey": {
+    "status": "not_offered",
+    "product": "",
+    "kind": "official",
+    "url": "https://www.mcdonalds.com/us/en-us/full-menu/burgers.html",
+    "quote": "Burgers: Big Mac, Quarter Pounder with Cheese, Double Quarter Pounder with Cheese, Quarter Pounder with Cheese Deluxe, McDouble, Daily Double, Bacon Quarter Pounder with Cheese, Cheeseburger, Double Cheeseburger, Hamburger",
+    "menu_url": "https://www.mcdonalds.com/us/en-us/full-menu/burgers.html",
+    "note": "Full US burgers page read; no turkey burger."
+   },
+   "plant": {
+    "status": "not_offered",
+    "product": "",
+    "kind": "official",
+    "url": "https://www.mcdonalds.com/us/en-us/full-menu/burgers.html",
+    "quote": "(same full burgers list; no McPlant or veggie patty)",
+    "menu_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+    "note": "No plant-based patty on the US full menu (the McPlant is not on the US menu)."
+   }
+  },
+  "drinks": {
+   "Coke": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.mcdonalds.com/us/en-us/full-menu/drinks.html",
+    "quote": "Soft Drinks: Coca-Cola\u00ae, Diet Coke\u00ae, Coca-Cola\u00ae Zero Sugar, Sprite\u00ae, Hi-C\u00ae Orange Lavaburst\u00ae, Dr Pepper\u00ae"
+   },
+   "Pepsi": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://www.mcdonalds.com/us/en-us/full-menu/drinks.html",
+    "quote": "Soft Drinks list has Coca-Cola, Diet Coke, Coke Zero Sugar, Sprite, Hi-C Orange Lavaburst, Dr Pepper only"
+   },
+   "Sprite": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.mcdonalds.com/us/en-us/full-menu/drinks.html",
+    "quote": "Sprite\u00ae"
+   },
+   "7-Up": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://www.mcdonalds.com/us/en-us/full-menu/drinks.html",
+    "quote": "Not in the Soft Drinks list"
+   },
+   "Mountain Dew": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://www.mcdonalds.com/us/en-us/full-menu/drinks.html",
+    "quote": "Not in the Soft Drinks list"
+   },
+   "fruit punch": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.mcdonalds.com/us/en-us/full-menu/drinks.html",
+    "quote": "Frozen Drinks: fruit juicy red Frozen Hawaiian Punch\u00ae"
+   },
+   "sweet tea": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.mcdonalds.com/us/en-us/full-menu/drinks.html",
+    "quote": "Iced Tea & Lemonade: Lemonade, Sweet Tea, Unsweetened Iced Tea"
+   },
+   "lemonade": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.mcdonalds.com/us/en-us/full-menu/drinks.html",
+    "quote": "Iced Tea & Lemonade: Lemonade"
+   },
+   "Hi-C": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.mcdonalds.com/us/en-us/full-menu/drinks.html",
+    "quote": "Hi-C\u00ae Orange Lavaburst\u00ae"
+   },
+   "Coca-Cola Freestyle": {
+    "status": "unknown",
+    "kind": "official",
+    "url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+    "quote": "If you use the self-service fountain inside the restaurant for your drink order, see the sign posted at the beverage fountain"
+   },
+   "_menu_url": "https://www.mcdonalds.com/us/en-us/full-menu/drinks.html",
+   "_note": "The fruit punch is Frozen Hawaiian Punch, a frozen drink, not a fountain punch. McDonald's Hi-C is Orange Lavaburst, not Flashin' Fruit Punch. The site mentions self-service fountains but nothing I read says they are Freestyle machines, so Freestyle stays unknown. Menu pages say 'At participating McDonald's' for app items."
+  },
+  "mac": {
+   "status": "no",
+   "product": "",
+   "kind": "official",
+   "url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+   "quote": "Fries & Sides: Small World Famous Fries\u00ae, Apple Slices (plus limited-time Pizza McShaker\u00ae Fries)",
+   "menu_url": "https://www.mcdonalds.com/us/en-us/full-menu.html",
+   "note": "Full US menu read; no mac & cheese."
+  },
+  "fries": [
+   {
+    "name": "World Famous Fries",
+    "cut": "unknown",
+    "seasoning": "salt only",
+    "topping": "none",
+    "kind": "official",
+    "url": "https://www.mcdonalds.com/us/en-us/faq/snacks-and-sides.html",
+    "quote": "The Fries are cooked in our kitchens, seasoned with salt, and served hot to you."
+   }
+  ],
+  "notes": "The fries are par-fried by suppliers in an oil blend with natural beef flavoring (same FAQ), so they are not vegetarian. Their cut isn't named on official pages. There is also a limited-time 'Little Nero's Pizza McShaker Fries' (seasoning shaker) on the full menu as of this read."
+ },
+ {
+  "chain": "Chick-fil-A",
+  "still_in_business": true,
+  "business_note": "Operating; US menu pages are current.",
+  "burger": {
+   "beef": {
+    "status": "not_offered",
+    "seasoned": "unknown",
+    "product": "",
+    "kind": "official",
+    "url": "https://www.chick-fil-a.com/menu/entrees",
+    "quote": "Entr\u00e9e Menu: Chick-fil-A Chicken Sandwich, Spicy Deluxe Sandwich, Spicy Chicken Sandwich, Chick-fil-A Nuggets, Grilled Nuggets, Chick-fil-A Deluxe Sandwich, Chick-fil-A Cool Wrap, Chick-fil-A Chick-n-Strips, Grilled Chicken Sandwich, Chick-fil-A Grilled Chicken Club Sandwich",
+    "menu_url": "https://www.chick-fil-a.com/menu/entrees",
+    "note": "Full official entr\u00e9e page read: chicken only, no burgers of any kind. 'seasoned' does not apply."
+   },
+   "turkey": {
+    "status": "not_offered",
+    "product": "",
+    "kind": "official",
+    "url": "https://www.chick-fil-a.com/menu/entrees",
+    "quote": "(entr\u00e9e list above: chicken items only)",
+    "menu_url": "https://www.chick-fil-a.com/menu/entrees",
+    "note": "No burgers."
+   },
+   "plant": {
+    "status": "not_offered",
+    "product": "",
+    "kind": "official",
+    "url": "https://www.chick-fil-a.com/menu/entrees",
+    "quote": "(entr\u00e9e list above: chicken items only)",
+    "menu_url": "https://www.chick-fil-a.com/menu/entrees",
+    "note": "No plant-based patty on the national entr\u00e9e page."
+   }
+  },
+  "drinks": {
+   "Coke": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.chick-fil-a.com/menu/beverages",
+    "quote": "Coca-Cola\u00ae 170 Cal per Container"
+   },
+   "Pepsi": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://www.chick-fil-a.com/customer-support/our-food/our-menu/what-kind-of-beverages-does-chick-fil-a-offer",
+    "quote": "Does Chick-fil-A have Coke\u00ae or Pepsi\u00ae products? Chick-fil-A\u00ae serves Coca-Cola\u00ae fountain beverages ... We also offer Dr Pepper\u00ae fountain beverages."
+   },
+   "Sprite": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.chick-fil-a.com/customer-support/our-food/our-menu/what-kind-of-beverages-does-chick-fil-a-offer",
+    "quote": "Chick-fil-A\u00ae serves Coca-Cola\u00ae fountain beverages, including, but not limited to: Coca-Cola\u00ae, Diet Coke\u00ae, Sprite\u00ae, Fanta\u00ae"
+   },
+   "7-Up": {
+    "status": "unknown",
+    "kind": "official",
+    "url": "https://www.chick-fil-a.com/customer-support/our-food/our-menu/what-kind-of-beverages-does-chick-fil-a-offer",
+    "quote": "including, but not limited to: Coca-Cola\u00ae, Diet Coke\u00ae, Sprite\u00ae, Fanta\u00ae ... We also offer Dr Pepper\u00ae fountain beverages."
+   },
+   "Mountain Dew": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://www.chick-fil-a.com/customer-support/our-food/our-menu/what-kind-of-beverages-does-chick-fil-a-offer",
+    "quote": "Does Chick-fil-A have Coke\u00ae or Pepsi\u00ae products? Chick-fil-A\u00ae serves Coca-Cola\u00ae fountain beverages"
+   },
+   "fruit punch": {
+    "status": "unknown",
+    "kind": "official",
+    "url": "https://www.chick-fil-a.com/menu/beverages",
+    "quote": "Fountain list is 'including, but not limited to'; no fruit punch named"
+   },
+   "sweet tea": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.chick-fil-a.com/menu/beverages",
+    "quote": "Freshly-Brewed Sweetened Iced Tea 120 Cal per Container"
+   },
+   "lemonade": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.chick-fil-a.com/menu/beverages/chick-fil-a-lemonade",
+    "quote": "Classic lemonade using three simple ingredients: real lemon juice\u2014not from concentrate, cane sugar, and water."
+   },
+   "Hi-C": {
+    "status": "unknown",
+    "kind": "official",
+    "url": "https://www.chick-fil-a.com/menu/beverages",
+    "quote": "Fountain list is 'including, but not limited to'; no Hi-C named"
+   },
+   "Coca-Cola Freestyle": {
+    "status": "unknown",
+    "kind": "official",
+    "url": "https://www.chick-fil-a.com/customer-support/our-food/our-menu/what-kind-of-beverages-does-chick-fil-a-offer",
+    "quote": "Chick-fil-A\u00ae offers a wide range of fountain beverages, served over ice from behind the counter."
+   },
+   "_menu_url": "https://www.chick-fil-a.com/menu/beverages",
+   "_note": "The beverages menu page names only Coca-Cola and Dr Pepper among fountain drinks; the beverage FAQ adds Diet Coke, Sprite and Fanta and says 'including, but not limited to', so the fountain list isn't complete and 7-Up, fruit punch and Hi-C stay unknown. Pepsi and Mountain Dew are marked not offered because the FAQ answers 'Coke or Pepsi?' with Coca-Cola. FAQ: 'Availability may differ at different locations. Check the Chick-fil-A App to find what's offered at your Restaurant.' Nothing says the drinks are Freestyle; they are poured behind the counter."
+  },
+  "mac": {
+   "status": "yes",
+   "product": "Mac & Cheese",
+   "kind": "official",
+   "url": "https://www.chick-fil-a.com/menu/kids-meals/small-mac-cheese",
+   "quote": "A classic macaroni and cheese recipe featuring a special blend of cheeses including Parmesan, Cheddar, and Romano. Baked in-restaurant to form a crispy top layer of baked cheese.",
+   "menu_url": "https://www.chick-fil-a.com/menu/sides",
+   "note": "Listed on the Sides menu as 'Mac & Cheese 450 Cal per Serving'; also a Kid's Meal entr\u00e9e and a catering tray."
+  },
+  "fries": [
+   {
+    "name": "Chick-fil-A Waffle Potato Fries",
+    "cut": "waffle",
+    "seasoning": "salt only",
+    "topping": "none",
+    "kind": "official",
+    "url": "https://www.chick-fil-a.com/menu/family-style-meals/medium-chick-fil-a-waffle-potato-fries",
+    "quote": "Waffle-cut potatoes cooked in canola oil until crispy outside and tender inside. Sprinkled with Sea Salt."
+   }
+  ],
+  "notes": "Chick-fil-A is chicken-only and sells no burgers. Closed Sundays (homepage: 'every day (except Sunday)')."
+ },
+ {
+  "chain": "Wendy's",
+  "still_in_business": true,
+  "business_note": "Operating; US order site and menu pages are current.",
+  "burger": {
+   "beef": {
+    "status": "offered",
+    "seasoned": "unknown",
+    "product": "Dave's Single/Double/Triple, Baconator, Jr. Hamburger, etc. (square fresh beef patties)",
+    "kind": "official",
+    "url": "https://wendys.com/blog/squares-beef-wendys-fresh-beef-faq",
+    "quote": "Square beef patties make it easy to know you're enjoying the very best hamburger for your buck: fresh, never frozen and made from 100% real beef. Our signature square hamburger patties have no fillers or additives",
+    "menu_url": "https://order.wendys.com/us/en/national/menu/hamburgers",
+    "note": "Couldn't read a US ingredient statement: the 'Ingredients' tab on order.wendys.com product pages is JavaScript-only. Evidence leans toward salt only, but none of it is a US official page. (1) Wendy's own UK pages (wendys.com/en-gb/menu-items/wendys-single and wendys-double) list 'Beef Patty: 100% Beef' plus a separate 'Table Salt' component. (2) The Wendy's Bahamas site (wendys.bs/hamburgers/daves-single, not wendys.com) lists 'Hamburger Patty: Ground Beef, Salt.' (3) Secondary: thedailymeal.com says 'The only ingredient listed as seasoning on Wendy's burgers is good old-fashioned salt.' No pepper is mentioned anywhere."
+   },
+   "turkey": {
+    "status": "not_offered",
+    "product": "",
+    "kind": "official",
+    "url": "https://order.wendys.com/us/en/national/menu/hamburgers",
+    "quote": "Hamburgers: Dave's Single, Dave's Double, Dave's Triple, Baconator, Son of Baconator, Big Bacon Classic (Single/Double/Triple), Bacon Double Stack, Jr. Bacon Cheeseburger, Jr. Cheeseburger Deluxe, Jr. Cheeseburger, Double Stack, Jr. Hamburger",
+    "menu_url": "https://order.wendys.com/us/en/national/menu/hamburgers",
+    "note": "Full US national hamburgers page read; no turkey."
+   },
+   "plant": {
+    "status": "not_offered",
+    "product": "",
+    "kind": "official",
+    "url": "https://order.wendys.com/us/en/national/menu/hamburgers",
+    "quote": "(same full hamburgers list; no plant-based patty)",
+    "menu_url": "https://order.wendys.com/us/en/national/menu/hamburgers",
+    "note": "A 'Curry Bean Burger' appears only in Wendy's UK nutrition PDFs, not on the US menu."
+   }
+  },
+  "drinks": {
+   "Coke": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://order.wendys.com/us/en/national/menu/beverages",
+    "quote": "Coca-Cola\u00ae 180-320 Cal"
+   },
+   "Pepsi": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://order.wendys.com/us/en/national/menu/beverages",
+    "quote": "Not in the national Beverages list"
+   },
+   "Sprite": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://order.wendys.com/us/en/national/menu/beverages",
+    "quote": "Sprite\u00ae 160-300 Cal"
+   },
+   "7-Up": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://order.wendys.com/us/en/national/menu/beverages",
+    "quote": "Not in the national Beverages list"
+   },
+   "Mountain Dew": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://order.wendys.com/us/en/national/menu/beverages",
+    "quote": "Not in the national Beverages list"
+   },
+   "fruit punch": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://order.wendys.com/us/en/national/menu/beverages",
+    "quote": "Hi-C\u00ae Flashin' Fruit Punch\u00ae 200-370 Cal"
+   },
+   "sweet tea": {
+    "status": "unknown",
+    "kind": "official",
+    "url": "https://order.wendys.com/us/en/national/menu/beverages",
+    "quote": "Not in the national Beverages list (no iced tea of any kind listed)",
+    "note": "Changed to unknown: not on the national list, but Freestyle machines may carry it."
+   },
+   "lemonade": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://order.wendys.com/us/en/national/menu/beverages",
+    "quote": "All-Natural Lemonade 190-330 Cal; Strawberry Lemonade; Pineapple Mango Lemonade; Watermelon Lemonade; Minute Maid\u00ae Light Lemonade"
+   },
+   "Hi-C": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://order.wendys.com/us/en/national/menu/beverages",
+    "quote": "Hi-C\u00ae Flashin' Fruit Punch\u00ae"
+   },
+   "Coca-Cola Freestyle": {
+    "status": "offered",
+    "kind": "official",
+    "url": "http://www.wendys.com/blog/contact-free-mobile-pouring-comes-to-wendys",
+    "quote": "Keep an eye out for this technology in your local Wendy's, because we are currently rolling it out to all Coca-Cola Freestyle dispensers across the U.S."
+   },
+   "_menu_url": "https://order.wendys.com/us/en/national/menu/beverages",
+   "_note": "National beverages list read in full. It ends 'Price and participation may vary.' The Freestyle evidence is a 2020 Wendy's blog post. A secondary Oct 2024 press release on prnewswire.com says Wendy's has 'Coca-Cola Freestyle dispensers, available in the drive thru and in the dining room'. Not every location may have one. Freestyle units can carry extra flavors that aren't on the national list, so a not-offered call (for example sweet tea) reflects the national menu only."
+  },
+  "mac": {
+   "status": "no",
+   "product": "",
+   "kind": "official",
+   "url": "https://order.wendys.com/national/menu/fries-sides",
+   "quote": "Fries & Sides: French Fries, Baconator Fries, Chili Cheese Fries, Cheese Fries, Chili, baked potatoes (5 kinds), Apple Bites, chicken nuggets",
+   "menu_url": "https://order.wendys.com/national/menu/fries-sides",
+   "note": "Full US national Fries & Sides page read; no mac & cheese."
+  },
+  "fries": [
+   {
+    "name": "Hot & Crispy French Fries (Natural-Cut)",
+    "cut": "unknown",
+    "seasoning": "salt only",
+    "topping": "none",
+    "kind": "official",
+    "url": "https://www.wendys.com/hot-crispy-fries",
+    "quote": "With natural-cut, skin-on potatoes, our French Fries are prepared to golden goodness and perfectly sprinkled with sea salt."
+   },
+   {
+    "name": "Cheese Fries",
+    "cut": "unknown",
+    "seasoning": "salt only",
+    "topping": "cheese",
+    "kind": "official",
+    "url": "https://order.wendys.com/national/menu/fries-sides",
+    "quote": "Cheese Fries 470 Cal"
+   },
+   {
+    "name": "Chili Cheese Fries",
+    "cut": "unknown",
+    "seasoning": "salt only",
+    "topping": "chili",
+    "kind": "official",
+    "url": "https://order.wendys.com/national/menu/fries-sides",
+    "quote": "Chili Cheese Fries 510 Cal"
+   },
+   {
+    "name": "Baconator Fries",
+    "cut": "unknown",
+    "seasoning": "salt only",
+    "topping": "cheese",
+    "kind": "official",
+    "url": "https://order.wendys.com/national/menu/fries-sides",
+    "quote": "Baconator Fries 450 Cal (official new-items page: 'Baconator Fries come with a classic cheese sauce, shredded cheddar, and bacon')"
+   }
+  ],
+  "notes": "order.wendys.com product 'Ingredients' tabs are JavaScript-only and didn't load. Chili Cheese Fries have both chili and cheese; the schema allows one topping value, so it's recorded as chili. Topped fries are the same base fry, so their seasoning is inferred as salt only from the base fry description."
+ }
+]

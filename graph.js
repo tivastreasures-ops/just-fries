@@ -4,6 +4,25 @@ import { CATEGORIES, DIMENSIONS, ITEMS, REAL_ITEMS, SEED_VERSION } from './seed-
 
 export class GraphError extends Error {}
 
+// "Not offered" may only come from a source that shows the menu. Returns a list of problems (empty = fine).
+export const MENU_EVIDENCE = new Set(['official', 'menu']);
+export function notOfferedProblems(it) {
+  const out = [];
+  const no = it.notOffered ?? {};
+  if (!Object.keys(no).length) return out;
+  if (!it.evidence || !MENU_EVIDENCE.has(it.evidence.kind)) out.push(`${it.id}: "not offered" needs a menu source, has ${it.evidence?.kind ?? 'none'}`);
+  if (it.evidence?.kind === 'official' && !it.evidence.menuUrl) out.push(`${it.id}: "not offered" needs evidence.menuUrl (the full menu page read)`);
+  for (const [d, vals] of Object.entries(no)) {
+    const has = [].concat(it.claims?.[d] ?? []);
+    const req = it.requests?.[d] ?? [];
+    for (const v of vals) {
+      if (!DIMENSIONS[d]?.values.includes(v)) out.push(`${it.id}: unknown value ${d}=${v}`);
+      if (has.includes(v) || req.includes(v)) out.push(`${it.id}: ${d}=${v} is both offered and not offered`);
+    }
+  }
+  return out;
+}
+
 export function makeRunner(db) {
   return (query, params = null) => {
     const env = JSON.parse(db.execute(query, params ? JSON.stringify(params) : null));
@@ -33,20 +52,24 @@ export function seed(run) {
     }
   }
   for (const [ds, list] of [['demo', ITEMS], ['real', REAL_ITEMS]]) for (const it of list) {
-    run('MATCH (m:MenuItem {id: $id})-[r:HAS|CAN_REQUEST]->() DELETE r', { id: it.id });
+    run('MATCH (m:MenuItem {id: $id})-[r:HAS|CAN_REQUEST|NOT_OFFERED]->() DELETE r', { id: it.id });
     run(`MATCH (c:FoodCategory {name: $cat})
-         MERGE (m:MenuItem {id: $id}) SET m.name = $name, m.dataset = $ds
+         MERGE (m:MenuItem {id: $id}) SET m.name = $name, m.dataset = $ds, m.open_list = $open
          MERGE (p:Place {name: $place}) SET p.dataset = $ds
          MERGE (m)-[:IN_CATEGORY]->(c)
-         MERGE (m)-[:SERVED_AT]->(p)`, { cat: it.cat, id: it.id, name: it.name, place: it.place, ds });
-    for (const [d, v] of Object.entries(it.claims)) {
+         MERGE (m)-[:SERVED_AT]->(p)`, { cat: it.cat, id: it.id, name: it.name, place: it.place, ds, open: !!it.openList });
+    for (const [d, vs] of Object.entries(it.claims)) for (const v of [].concat(vs)) {
       run('MATCH (m:MenuItem {id: $id}), (a:Attr {dim: $d, value: $v}) MERGE (m)-[:HAS]->(a)', { id: it.id, d, v });
+    }
+    // Only write "not offered" edges when the source shows the menu; otherwise those values stay unknown.
+    if (notOfferedProblems(it).length === 0) for (const [d, vals] of Object.entries(it.notOffered ?? {})) for (const v of vals) {
+      run('MATCH (m:MenuItem {id: $id}), (a:Attr {dim: $d, value: $v}) MERGE (m)-[:NOT_OFFERED]->(a)', { id: it.id, d, v });
     }
     if (it.evidence) {
       run(`MATCH (m:MenuItem {id: $id})
-           MERGE (e:EvidenceSource {id: $eid}) SET e.kind = $kind, e.last_checked = $checked, e.note = $note, e.url = $url
+           MERGE (e:EvidenceSource {id: $eid}) SET e.kind = $kind, e.last_checked = $checked, e.note = $note, e.url = $url, e.menu_url = $murl
            MERGE (m)-[:VERIFIED_BY]->(e)`,
-        { id: it.id, eid: 'ev-' + it.id, kind: it.evidence.kind, checked: it.evidence.checked, note: it.evidence.note, url: it.evidence.url ?? '' });
+        { id: it.id, eid: 'ev-' + it.id, kind: it.evidence.kind, checked: it.evidence.checked, note: it.evidence.note, url: it.evidence.url ?? '', murl: it.evidence.menuUrl ?? '' });
     }
     for (const [d, vals] of Object.entries(it.requests ?? {})) for (const v of vals) {
       run('MATCH (m:MenuItem {id: $id}), (a:Attr {dim: $d, value: $v}) MERGE (m)-[:CAN_REQUEST]->(a)', { id: it.id, d, v });
@@ -87,12 +110,16 @@ MATCH (p:UserPreference {profile: "me"})-[:WANTS]->(w:Attr)-[:ABOUT]->(d:Dimensi
 MATCH (c:FoodCategory)-[:ASKS]->(d)
 MATCH (m:MenuItem {dataset: $ds})-[:IN_CATEGORY]->(c)
 OPTIONAL MATCH (m)-[:HAS]->(a:Attr)-[:ABOUT]->(d)
+WITH m, d, w, collect(a.value) AS actuals
 OPTIONAL MATCH (m)-[:CAN_REQUEST]->(r:Attr)-[:ABOUT]->(d)
-WITH m, d, w, a, collect(r.value) AS requestable
-RETURN m.id AS id, d.name AS dim, d.label AS dim_label, w.value AS wanted, a.value AS actual,
-       CASE WHEN a.value = w.value THEN 'match'
+WITH m, d, w, actuals, collect(r.value) AS requestable
+OPTIONAL MATCH (m)-[:NOT_OFFERED]->(n:Attr)-[:ABOUT]->(d)
+WITH m, d, w, actuals, requestable, collect(n.value) AS absent
+RETURN m.id AS id, d.name AS dim, d.label AS dim_label, w.value AS wanted, actuals,
+       CASE WHEN w.value IN actuals THEN 'match'
             WHEN w.value IN requestable THEN 'request'
-            WHEN a IS NULL THEN 'unknown'
+            WHEN w.value IN absent THEN 'not_offered'
+            WHEN size(actuals) = 0 OR m.open_list = true THEN 'unknown'
             ELSE 'mismatch' END AS claim`;
 
 const ITEMS_QUERY = `
@@ -101,12 +128,14 @@ MATCH (m)-[:SERVED_AT]->(p:Place)
 OPTIONAL MATCH (m)-[:VERIFIED_BY]->(e:EvidenceSource)
 OPTIONAL MATCH (m)-[:COOKED_IN]->(f:Fryer)
 RETURN m.id AS id, m.name AS name, c.name AS cat, p.name AS place,
-       e.kind AS ev_kind, e.last_checked AS ev_checked, e.note AS ev_note, e.url AS ev_url, f.status AS fryer, f.note AS f_note, f.url AS f_url, f.kind AS f_kind
+       e.kind AS ev_kind, e.last_checked AS ev_checked, e.note AS ev_note, e.url AS ev_url, e.menu_url AS ev_menu_url, f.status AS fryer, f.note AS f_note, f.url AS f_url, f.kind AS f_kind
 ORDER BY name`;
 
 // Roll claims up into one verdict. Unknown data can NEVER produce MATCH.
+// Not offered = the menu shows it isn't sold; it is never a match and is reported before a plain mismatch.
 export function rollUp(claims, hasEvidence) {
   if (claims.length === 0) return 'NO_PREFERENCE';
+  if (claims.some(c => c.claim === 'not_offered')) return 'NOT_OFFERED';
   if (claims.some(c => c.claim === 'mismatch')) return 'MISMATCH';
   if (claims.some(c => c.claim === 'unknown') || !hasEvidence) return 'UNVERIFIED';
   if (claims.some(c => c.claim === 'request')) return 'REQUEST';   // only possible by asking: never a confirmed default
@@ -119,13 +148,14 @@ export function verdicts(run, ds = 'demo') {
   const byItem = new Map();
   for (const r of claimRows) {
     if (!byItem.has(r.id)) byItem.set(r.id, []);
-    byItem.get(r.id).push({ dim: r.dim, dim_label: r.dim_label, wanted: r.wanted, actual: r.actual, claim: r.claim });
+    byItem.get(r.id).push({ dim: r.dim, dim_label: r.dim_label, wanted: r.wanted, actual: (r.actuals ?? []).join(', ') || null, claim: r.claim });
   }
   return items.map(it => {
-    const claims = byItem.get(it.id) ?? [];
+    // Belt and braces: a "not offered" claim without a menu source is downgraded to unknown.
+    const claims = (byItem.get(it.id) ?? []).map(c => c.claim === 'not_offered' && !MENU_EVIDENCE.has(it.ev_kind) ? { ...c, claim: 'unknown' } : c);
     return {
       id: it.id, name: it.name, cat: it.cat, place: it.place, ds,
-      evidence: it.ev_kind ? { kind: it.ev_kind, checked: it.ev_checked, note: it.ev_note, url: it.ev_url || '' } : null,
+      evidence: it.ev_kind ? { kind: it.ev_kind, checked: it.ev_checked, note: it.ev_note, url: it.ev_url || '', menuUrl: it.ev_menu_url || '' } : null,
       fryer: it.fryer ?? 'unknown', fryerSource: { note: it.f_note || '', url: it.f_url || '', kind: it.f_kind || '' },
       claims,
       verdict: rollUp(claims, !!it.ev_kind),

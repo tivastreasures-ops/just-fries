@@ -1,0 +1,531 @@
+[
+ {
+  "chain": "Shake Shack",
+  "still_in_business": true,
+  "business_note": "",
+  "burger": {
+   "beef": {
+    "status": "offered",
+    "seasoned": "yes",
+    "product": "ShackBurger / Hamburger (100% Angus beef)",
+    "kind": "official",
+    "url": "http://order.shakeshack.com/",
+    "quote": "A made-to-order quarter pound* per patty of 100% Angus beef with American cheese, lettuce, tomato, and ShackSauce on a toasted potato bun.",
+    "menu_url": "https://shakeshack.com/sites/default/files/2026-01/_Master%20Nut%20%26%20Allergen%201.6.26.pdf",
+    "seasoned_kind": "secondary",
+    "seasoned_url": "https://www.publishersweekly.com/pw/by-topic/industry-news/cooking/article/73615-how-to-make-shake-shack-s-famous-shack-burger-at-home-a-recipe-report.html",
+    "seasoned_quote": "We mix ½ cup kosher salt with ½ teaspoon freshly ground pepper and use that mixture to season our burgers as they cook.",
+    "note": "Offered status is official. Seasoning evidence is SECONDARY: it is Shake Shack's own 2017 cookbook (Shake Shack: Recipes & Stories, (c) Shake Shack Enterprises) reprinted on Publishers Weekly/Eater. No page on shakeshack.com that I read states the patty is seasoned; the official nutrition PDF gives no ingredient list for 'Burger Patty' (only nutrition: 690 mg sodium). Treat seasoned=yes as secondary."
+   },
+   "turkey": {
+    "status": "not_offered",
+    "product": "",
+    "kind": "official",
+    "url": "https://shakeshack.com/sites/default/files/2026-01/_Master%20Nut%20%26%20Allergen%201.6.26.pdf",
+    "quote": "",
+    "menu_url": "https://shakeshack.com/sites/default/files/2026-01/_Master%20Nut%20%26%20Allergen%201.6.26.pdf",
+    "note": "Official Nutrition & Allergen PDF burger section (ShackBurger, Hamburger, Cheeseburger, SmokeShack, Avocado Bacon, 'Shroom, Shack Stack, Veggie Shack, LTO burgers) lists no turkey item; order page Burgers & More also has none."
+   },
+   "plant": {
+    "status": "offered",
+    "product": "Veggie Shack (vegetable/grain patty; not Impossible/Beyond)",
+    "kind": "official",
+    "url": "http://order.shakeshack.com/",
+    "quote": "Veggie Shack™ Our veggie burger packed with mushrooms, sweet potatoes, carrots, farro, and quinoa, and topped with American cheese, crispy onions, pickles and ShackSauce",
+    "menu_url": "https://shakeshack.com/sites/default/files/2026-01/_Master%20Nut%20%26%20Allergen%201.6.26.pdf",
+    "note": "Vegetarian as served (cheese, ShackSauce contain milk/egg). Order page: 'To make it vegan, remove the American cheese, crispy onions, and ShackSauce.' 'Shroom Burger (fried portobello) is a second vegetarian option. No Impossible/Beyond patty listed."
+   }
+  },
+  "drinks": {
+   "Coke": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://shakeshack.com/sites/default/files/2026-01/_Master%20Nut%20%26%20Allergen%201.6.26.pdf",
+    "quote": "Coke Small, Coke Large"
+   },
+   "Pepsi": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://shakeshack.com/sites/default/files/2026-01/_Master%20Nut%20%26%20Allergen%201.6.26.pdf",
+    "quote": "Pepsi Small*, Pepsi Large* ... *This item is not available at all Shacks.",
+    "note": "Select locations only; not in the regular order-page soda list."
+   },
+   "Sprite": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://shakeshack.com/sites/default/files/2026-01/_Master%20Nut%20%26%20Allergen%201.6.26.pdf",
+    "quote": "Sprite Small, Sprite Large"
+   },
+   "7-Up": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://shakeshack.com/sites/default/files/2026-01/_Master%20Nut%20%26%20Allergen%201.6.26.pdf",
+    "quote": "",
+    "note": "Absent from the full drinks section of the official PDF."
+   },
+   "Mountain Dew": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://shakeshack.com/sites/default/files/2026-01/_Master%20Nut%20%26%20Allergen%201.6.26.pdf",
+    "quote": "Mountain Dew Small*, Mountain Dew Large* ... *This item is not available at all Shacks.",
+    "note": "Select locations only."
+   },
+   "fruit punch": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://shakeshack.com/sites/default/files/2026-01/_Master%20Nut%20%26%20Allergen%201.6.26.pdf",
+    "quote": "",
+    "note": "No fruit punch in the official drinks list."
+   },
+   "sweet tea": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://shakeshack.com/sites/default/files/2026-01/_Master%20Nut%20%26%20Allergen%201.6.26.pdf",
+    "quote": "Sweetened Iced Tea Small, Sweetened Iced Tea Large",
+    "note": "Order page (July 2026) shows only 'Organic Iced Tea ... brewed fresh daily 5 cals' (unsweetened); sweetened tea is in the official PDF but may not be at every Shack."
+   },
+   "lemonade": {
+    "status": "offered",
+    "kind": "official",
+    "url": "http://order.shakeshack.com/",
+    "quote": "Shack-made Lemonade ... Lemonades and iced teas made in house with real cane sugar"
+   },
+   "Hi-C": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://shakeshack.com/sites/default/files/2026-01/_Master%20Nut%20%26%20Allergen%201.6.26.pdf",
+    "quote": "",
+    "note": "No Hi-C in the official drinks list."
+   },
+   "Coca-Cola Freestyle": {
+    "status": "unknown",
+    "kind": "",
+    "url": "",
+    "quote": "",
+    "note": "No official statement found either way; the order page lists a fixed set of fountain sodas."
+   },
+   "_menu_url": "https://shakeshack.com/sites/default/files/2026-01/_Master%20Nut%20%26%20Allergen%201.6.26.pdf",
+   "_note": "From the official Nutrition & Allergen PDF drinks section; items marked * carry the footnote '*This item is not available at all Shacks.' The order-page Soda section (cached July 2026) shows only Coca-Cola-brand sodas (Coke, Coke Zero, Diet Coke, Sprite, Fanta Orange, Dr. Pepper, Ginger Ale, Barq's), so Pepsi products appear to be select-location only (e.g. venues)."
+  },
+  "mac": {
+   "status": "yes",
+   "product": "Mac & Cheese (LIMITED TIME); also Mac & Cheese Bites (LTO, Sept 2026)",
+   "kind": "official",
+   "url": "http://order.shakeshack.com/",
+   "quote": "LIMITED TIME ONLY Mac & Cheese Cavatappi pasta mixed with a creamy cheddar and American cheese sauce, topped with toasted breadcrumbs (Contains: Milk, Egg, Wheat) 550 cals",
+   "menu_url": "https://shakeshack.com/sites/default/files/2026-01/_Master%20Nut%20%26%20Allergen%201.6.26.pdf",
+   "note": "Limited-time item, not core menu. Official PDF lists 'Mac & Cheese with Panko Breadcrumbs'. Official blog (shakeshack.com/blog/our-food/shake-shacks-black-truffle-menu-is-back, Sept 29 2026) lists 'NEW Mac & Cheese Bites ... Crispy bites filled with ditalini pasta and creamy cheddar and American cheese sauce' for a limited time. Availability on any given date is not guaranteed."
+  },
+  "fries": [
+   {
+    "name": "Fries",
+    "cut": "crinkle",
+    "seasoning": "unknown",
+    "topping": "none",
+    "kind": "official",
+    "url": "http://order.shakeshack.com/",
+    "quote": "Fries Crispy crinkle cut fries 470 cals"
+   },
+   {
+    "name": "Cheese Fries",
+    "cut": "crinkle",
+    "seasoning": "unknown",
+    "topping": "cheese",
+    "kind": "official",
+    "url": "http://order.shakeshack.com/",
+    "quote": "Crispy, crinkle cut fries topped with melted cheddar and American cheese (Contains: Milk) 710 cals"
+   }
+  ],
+  "notes": "shakeshack.com/menu returned a Cloudflare 'you have been blocked' page and shakeshack.com home was JS-only; not bypassed. Menu read from order.shakeshack.com (cached 2026-07-15) and the official Nutrition & Allergen PDF (file path dated 2026-01, internal title '7.14 & 8.18.26'). Site footer: 'Some information on this site may vary slightly by location and in stadium, event venues and international Shacks.' Also LTO spicy fries: 'Crispy crinkle cut fries spiced with our own hot pepper blend of cayenne, garlic, and paprika'."
+ },
+ {
+  "chain": "In-N-Out Burger",
+  "still_in_business": true,
+  "business_note": "",
+  "burger": {
+   "beef": {
+    "status": "offered",
+    "seasoned": "yes",
+    "product": "Hamburger / Cheeseburger / Double-Double",
+    "kind": "official",
+    "url": "https://www.in-n-out.com/menu/nutrition-info",
+    "quote": "100% Ground Beef + Seasoning (Salt, Black Pepper, and Oil [Avocado Oil or Canola Oil])",
+    "menu_url": "https://www.in-n-out.com/menu/nutrition-info",
+    "note": ""
+   },
+   "turkey": {
+    "status": "not_offered",
+    "product": "",
+    "kind": "official",
+    "url": "https://www.in-n-out.com/menu/nutrition-info",
+    "quote": "",
+    "menu_url": "https://www.in-n-out.com/menu/nutrition-info",
+    "note": "Official Nutrition Info page lists the whole menu (Double-Double, Cheeseburger, Hamburger, French Fries, 3 shakes, beverages, condiments, add-ons, cookout truck items); no turkey."
+   },
+   "plant": {
+    "status": "not_offered",
+    "product": "",
+    "kind": "official",
+    "url": "https://www.in-n-out.com/menu/nutrition-info",
+    "quote": "",
+    "menu_url": "https://www.in-n-out.com/menu/nutrition-info",
+    "note": "No plant/veggie patty on the full Nutrition Info list. (Not So Secret Menu page not checked for a grilled-cheese/veggie option; that is not a patty.)"
+   }
+  },
+  "drinks": {
+   "Coke": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.in-n-out.com/menu/nutrition-info",
+    "quote": "Coca-Cola"
+   },
+   "Pepsi": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://www.in-n-out.com/menu/nutrition-info",
+    "quote": ""
+   },
+   "Sprite": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://www.in-n-out.com/menu/nutrition-info",
+    "quote": "",
+    "note": "Lemon-lime soda served is 7-Up."
+   },
+   "7-Up": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.in-n-out.com/menu/nutrition-info",
+    "quote": "7-Up Carbonated Water, Syrup ( High Fructose Corn Syrup, Water, Citric Acid, ...)"
+   },
+   "Mountain Dew": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://www.in-n-out.com/menu/nutrition-info",
+    "quote": ""
+   },
+   "fruit punch": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://www.in-n-out.com/menu/nutrition-info",
+    "quote": ""
+   },
+   "sweet tea": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.in-n-out.com/menu/nutrition-info",
+    "quote": "Sweet Iced Tea* ... *Available only in certain markets.",
+    "note": "Regional only."
+   },
+   "lemonade": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.in-n-out.com/menu/nutrition-info",
+    "quote": "Signature Pink Lemonade; Lite Pink Lemonade"
+   },
+   "Hi-C": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://www.in-n-out.com/menu/nutrition-info",
+    "quote": ""
+   },
+   "Coca-Cola Freestyle": {
+    "status": "unknown",
+    "kind": "",
+    "url": "",
+    "quote": "",
+    "note": "Not mentioned; the official list shows a fixed set of six fountain sodas (Coca-Cola, Diet Coke, Cherry Coke, Barq's Root Beer, 7-Up, Dr. Pepper)."
+   },
+   "_menu_url": "https://www.in-n-out.com/menu/nutrition-info",
+   "_note": "Full beverage list on the official Nutrition Info page: Coca-Cola, Diet Coke, Cherry Coke, Barq's Root Beer, 7-Up, Dr. Pepper, Signature Pink Lemonade, Lite Pink Lemonade, Sweet Iced Tea* (*Available only in certain markets), Unsweetened Iced Tea, Milk, Hot Cocoa, Coffee, Decaf Coffee. Page also says 'ingredients may vary based on regional availability'."
+  },
+  "mac": {
+   "status": "no",
+   "product": "",
+   "kind": "official",
+   "url": "https://www.in-n-out.com/menu/nutrition-info",
+   "quote": "",
+   "menu_url": "https://www.in-n-out.com/menu/nutrition-info",
+   "note": "Not on the full official Nutrition Info menu list."
+  },
+  "fries": [
+   {
+    "name": "French Fries",
+    "cut": "unknown",
+    "seasoning": "spiced",
+    "topping": "none",
+    "kind": "official",
+    "url": "https://www.in-n-out.com/menu/nutrition-info",
+    "quote": "Potatoes, Sunflower Oil (Dimethylpolysiloxane [foaming reducer]), Seasoning (Salt, Black Pepper, and Oil [Avocado Oil or Canola Oil])",
+    "note": "Official ingredient list names salt AND black pepper, so recorded as 'spiced' rather than 'salt only'. Cut not stated on pages read."
+   }
+  ],
+  "notes": "in-n-out.com/menu/beverages returned 404; the Nutrition Info page has the complete list. Not So Secret Menu (e.g., Animal Style fries with cheese) not checked."
+ },
+ {
+  "chain": "Burger King",
+  "still_in_business": true,
+  "business_note": "",
+  "burger": {
+   "beef": {
+    "status": "offered",
+    "seasoned": "yes",
+    "product": "Whopper (Whopper Jr./Hamburger/Cheeseburger list no seasoning)",
+    "kind": "official",
+    "url": "https://bk-use1-prod.sites.rbictg.com/nutrition/ingredients.pdf",
+    "quote": "Whopper® (Single, Double, Triple): Sesame Seed Bun, Whopper Beef Patty (-ies), Salt and Pepper Seasoning ... Salt and Pepper Seasoning: Salt, black pepper, canola oil (anti-dusting agent) and silicon dioxide (anti-caking agent). Whopper Beef Patty: 100% beef.",
+    "menu_url": "https://bk-use1-prod.sites.rbictg.com/nutrition/ingredients.pdf",
+    "note": "Patty itself is '100% beef' (bk.com/our-burgers: 'no fillers, no preservatives, no additives'), but Salt and Pepper Seasoning is a listed component of the Whopper, Whopper with Bacon & Cheese, Texas Double Whopper and Bacon King. Whopper Jr., Hamburger and Cheeseburger build lists show the Whopper Jr. Beef Patty with no seasoning line. BK 'INGREDIENT INFORMATION, Last updated August 2025, U.S. Market Edition' PDF, hosted on bk-use1-prod.sites.rbictg.com (Burger King's/RBI's own site host, not bk.com itself). bk.com/nutrition-explorer is JS-only and its item list could not be read."
+   },
+   "turkey": {
+    "status": "not_offered",
+    "product": "",
+    "kind": "official",
+    "url": "https://bk-use1-prod.sites.rbictg.com/nutrition/ingredients.pdf",
+    "quote": "",
+    "menu_url": "https://bk-use1-prod.sites.rbictg.com/nutrition/ingredients.pdf",
+    "note": "No turkey item in the Aug 2025 U.S. ingredient list. BK 'INGREDIENT INFORMATION, Last updated August 2025, U.S. Market Edition' PDF, hosted on bk-use1-prod.sites.rbictg.com (Burger King's/RBI's own site host, not bk.com itself). bk.com/nutrition-explorer is JS-only and its item list could not be read."
+   },
+   "plant": {
+    "status": "offered",
+    "product": "Impossible Whopper",
+    "kind": "official",
+    "url": "https://bk-use1-prod.sites.rbictg.com/nutrition/ingredients.pdf",
+    "quote": "Impossible™ Whopper Patty: Water, soy protein concentrate, sunflower oil, coconut oil, natural flavors",
+    "menu_url": "https://bk-use1-prod.sites.rbictg.com/nutrition/ingredients.pdf",
+    "note": "Older official BK nutrition PDF: 'The IMPOSSIBLE™ patty is cooked on the same grill as meat patties' and BK 'makes no claim that the IMPOSSIBLE™ WHOPPER® ... meets the requirements of a vegan or vegetarian diet.'"
+   }
+  },
+  "drinks": {
+   "Coke": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://bk-use1-prod.sites.rbictg.com/nutrition/ingredients.pdf",
+    "quote": "Coca-Cola"
+   },
+   "Pepsi": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://bk-use1-prod.sites.rbictg.com/nutrition/ingredients.pdf",
+    "quote": "",
+    "note": "Absent from Aug 2025 U.S. ingredient list beverage entries."
+   },
+   "Sprite": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://bk-use1-prod.sites.rbictg.com/nutrition/ingredients.pdf",
+    "quote": "Sprite"
+   },
+   "7-Up": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://bk-use1-prod.sites.rbictg.com/nutrition/ingredients.pdf",
+    "quote": "",
+    "note": "Absent from Aug 2025 list."
+   },
+   "Mountain Dew": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://bk-use1-prod.sites.rbictg.com/nutrition/ingredients.pdf",
+    "quote": "",
+    "note": "Absent from Aug 2025 list (citrus soda listed is Mello Yello)."
+   },
+   "fruit punch": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://bk-use1-prod.sites.rbictg.com/nutrition/ingredients.pdf",
+    "quote": "HI-C Fruit Punch"
+   },
+   "sweet tea": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://bk-use1-prod.sites.rbictg.com/nutrition/ingredients.pdf",
+    "quote": "Sweetened Iced Tea"
+   },
+   "lemonade": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://bk-use1-prod.sites.rbictg.com/nutrition/ingredients.pdf",
+    "quote": "Minute Maid Lemonade; Strawberry Lemonade; Mango Peach Lemonade; Classic Lemonade"
+   },
+   "Hi-C": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://bk-use1-prod.sites.rbictg.com/nutrition/ingredients.pdf",
+    "quote": "HI-C Fruit Punch; HI-C Pink Lemonade"
+   },
+   "Coca-Cola Freestyle": {
+    "status": "offered",
+    "kind": "secondary",
+    "url": "https://s26.q4cdn.com/317237604/files/doc_downloads/legacy_docs/burgerking/2011/85a03356-5e25-2c64-1c3b-d292b3da889a.pdf",
+    "quote": "With the debut of Coca-Cola Freestyle® fountains in all Burger King Corporation company-owned restaurant locations across the U.S. ...",
+    "note": "BK press release dated Dec 6 2011 (archived investor PDF on q4cdn, not bk.com). Old; covers company-owned units; a 2013 trade article said ~30% of the system. Not every location has Freestyle; current share unknown."
+   },
+   "_menu_url": "https://bk-use1-prod.sites.rbictg.com/nutrition/ingredients.pdf",
+   "_note": "Beverage entries in the Aug 2025 U.S. ingredient list: Coca-Cola, Coca-Cola Zero Sugar, Diet Coke, Dr Pepper, Sprite, Sprite Zero, Fanta Orange, Barq's Root Beer, Mello Yello, HI-C Fruit Punch, HI-C Pink Lemonade, Sweetened Iced Tea, Unsweetened Iced Tea, Minute Maid Lemonade, Mango Peach Lemonade, Strawberry Lemonade, Classic Lemonade, Frozen Coke, Frozen Fanta Blue Raspberry, Frozen Fanta Wild Cherry, Frozen Cotton Candy (Cloud), POWERade Mountain Blast, juices, water, coffees. The document says 'some menu items may not be available at every restaurant.' List is 15 months old; bk.com live nutrition explorer could not be read."
+  },
+  "mac": {
+   "status": "no",
+   "product": "",
+   "kind": "official",
+   "url": "https://bk-use1-prod.sites.rbictg.com/nutrition/ingredients.pdf",
+   "quote": "",
+   "menu_url": "https://bk-use1-prod.sites.rbictg.com/nutrition/ingredients.pdf",
+   "note": "No mac & cheese in the Aug 2025 U.S. ingredient list. BK 'INGREDIENT INFORMATION, Last updated August 2025, U.S. Market Edition' PDF, hosted on bk-use1-prod.sites.rbictg.com (Burger King's/RBI's own site host, not bk.com itself). bk.com/nutrition-explorer is JS-only and its item list could not be read."
+  },
+  "fries": [
+   {
+    "name": "French Fries",
+    "cut": "unknown",
+    "seasoning": "unknown",
+    "topping": "none",
+    "kind": "official",
+    "url": "https://bk-use1-prod.sites.rbictg.com/nutrition/ingredients.pdf",
+    "quote": "French Fries: Potatoes, Vegetable Oil (Soybean Oil and/or Canola and/or Palm Oil) Modified Potato Starch",
+    "note": "Ingredient line lists no salt; whether salt is added in-restaurant is not stated, so seasoning left unknown. Other fries items listed: Mozzarella Fries, Churro Fries (dessert), Chicken Fries (chicken)."
+   }
+  ],
+  "notes": "bk.com menu/nutrition pages are JS-only; bk.com/nutrition-info-2026-pdf and bk.com/Nutrition/PDFs/regional_menu.pdf returned the generic home shell. origin.bk.com/pdfs/allergens.pdf (FAQ link) is dated June 2017 - not used. Third-party menu sites (Nov 2026) also list Hi-C Fruit Punch, Hi-C Pink Lemonade, sweet tea and Minute Maid Lemonade, consistent with the official PDF, but were not used as evidence."
+ },
+ {
+  "chain": "Jack in the Box",
+  "still_in_business": true,
+  "business_note": "",
+  "burger": {
+   "beef": {
+    "status": "offered",
+    "seasoned": "yes",
+    "product": "Jumbo Jack / Jr. Jumbo Jack / Hamburger / Smashed Jack etc.",
+    "kind": "official",
+    "url": "https://www.jackinthebox.com/menu/product-details?productId=5750",
+    "quote": "100% beef seasoned as it grills with one pickle, ketchup & mustard on a toasted buttery bakery bun.",
+    "menu_url": "https://www.jackinthebox.com/menu/categories/products?category=burgers-static",
+    "note": "Ingredient & Allergen Statements 2026 (linked from jackinthebox.com product pages, hosted on JITB's cdn.sanity.io; read via search excerpt, direct fetch was robots-blocked): 'Beef Hamburger Patty , Jumbo and Regular Beef Beef Patty, Smashed Beef, Contains 2% Or Less Of Encapsulated Salt, And Natural Flavor.'"
+   },
+   "turkey": {
+    "status": "not_offered",
+    "product": "",
+    "kind": "official",
+    "url": "https://www.jackinthebox.com/menu/categories/products?category=burgers-static",
+    "quote": "",
+    "menu_url": "https://www.jackinthebox.com/menu/categories/products?category=burgers-static",
+    "note": "Official Burgers category page (25 items, read 2026-12-02) has no turkey burger."
+   },
+   "plant": {
+    "status": "not_offered",
+    "product": "",
+    "kind": "official",
+    "url": "https://www.jackinthebox.com/menu/categories/products?category=burgers-static",
+    "quote": "",
+    "menu_url": "https://www.jackinthebox.com/menu/categories/products?category=burgers-static",
+    "note": "Official Burgers category page has no veggie/plant-based patty."
+   }
+  },
+  "drinks": {
+   "Coke": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.jackinthebox.com/menu/categories/products?category=drinks",
+    "quote": "Coca-Cola®"
+   },
+   "Pepsi": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://www.jackinthebox.com/menu/categories/products?category=drinks",
+    "quote": ""
+   },
+   "Sprite": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.jackinthebox.com/menu/categories/products?category=drinks",
+    "quote": "Sprite®"
+   },
+   "7-Up": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://www.jackinthebox.com/menu/categories/products?category=drinks",
+    "quote": ""
+   },
+   "Mountain Dew": {
+    "status": "not_offered",
+    "kind": "official",
+    "url": "https://www.jackinthebox.com/menu/categories/products?category=drinks",
+    "quote": ""
+   },
+   "fruit punch": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.jackinthebox.com/menu/categories/products?category=drinks",
+    "quote": "Hi-C® Fruit Punch"
+   },
+   "sweet tea": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.jackinthebox.com/menu/categories/products?category=drinks",
+    "quote": "Gold Peak® Sweet Iced Tea",
+    "note": "Listed on the drinks page (read 2026-12-03) but absent from the drinks-group-static variant of the page linked from the main menu, which shows only 'Gold Peak® Iced Tea' - likely not at every location."
+   },
+   "lemonade": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.jackinthebox.com/menu/categories/products?category=drinks",
+    "quote": "Minute Maid® Lemonade"
+   },
+   "Hi-C": {
+    "status": "offered",
+    "kind": "official",
+    "url": "https://www.jackinthebox.com/menu/categories/products?category=drinks",
+    "quote": "Hi-C® Fruit Punch"
+   },
+   "Coca-Cola Freestyle": {
+    "status": "unknown",
+    "kind": "",
+    "url": "",
+    "quote": "",
+    "note": "No official statement found."
+   },
+   "_menu_url": "https://www.jackinthebox.com/menu/categories/products?category=drinks",
+   "_note": "Official Soft Drinks list: Coca-Cola, Coca-Cola Cherry, Coca-Cola Zero Sugar, Diet Coke, Dr Pepper, Diet Dr Pepper, Sprite, Fanta, Hi-C Fruit Punch, Barq's Root Beer, Gold Peak Iced Tea, Gold Peak Sweet Iced Tea, Minute Maid Lemonade; plus ICEE slushies, Twisted Sodas, Red Bull Infusions, milk tea/coffee, bottled drinks. Product pages say 'Pricing and availability varies by location.'"
+  },
+  "mac": {
+   "status": "no",
+   "product": "",
+   "kind": "official",
+   "url": "https://www.jackinthebox.com/menu/categories/products?category=snacks-and-fries-static",
+   "quote": "",
+   "menu_url": "https://www.jackinthebox.com/menu/categories/products?category=snacks-and-fries-static",
+   "note": "Not on the official Snacks & Fries page or any of the 12 main menu categories' sides; 2026 Nutrition Facts PDF Snacks & Sides list (egg rolls, fries, onion rings, curly fries, side salad, stuffed jalapeños, taco) has none."
+  },
+  "fries": [
+   {
+    "name": "French Fries",
+    "cut": "unknown",
+    "seasoning": "salt only",
+    "topping": "none",
+    "kind": "official",
+    "url": "https://www.jackinthebox.com/menu/product-details?productId=68",
+    "quote": "Lightly salted, real potatoes fried to crispy perfection and served hot."
+   },
+   {
+    "name": "Seasoned Curly Fries",
+    "cut": "unknown",
+    "seasoning": "spiced",
+    "topping": "none",
+    "kind": "official",
+    "url": "https://www.jackinthebox.com/menu/product-details?productId=69",
+    "quote": "Perfectly seasoned, crispy curly fries."
+   },
+   {
+    "name": "Cheesy Ranch Sauced & Loaded Curly Fries",
+    "cut": "unknown",
+    "seasoning": "spiced",
+    "topping": "cheese",
+    "kind": "official",
+    "url": "https://www.jackinthebox.com/menu/categories/products?category=snacks-and-fries-static",
+    "quote": "Cheesy Ranch Sauced & Loaded Curly Fries",
+    "note": "Topping inferred from item name only; description not read."
+   }
+  ],
+  "notes": "Direct fetch of the Ingredient & Allergen PDF on cdn.sanity.io was robots-disallowed for one tool; content came from a search excerpt of the same official file (dated 10/23/26). Halfsie Fries also listed (half fries, half curly)."
+ }
+]
